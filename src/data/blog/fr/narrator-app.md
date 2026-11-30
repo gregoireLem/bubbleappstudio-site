@@ -38,6 +38,8 @@ Vérifiez ces points avant de lancer la première nuit :
 - **Les informations secrètes restent privées.** Ne posez pas l’écran face à tout le monde lorsqu’un rôle ou une action confidentielle apparaît.
 - **Chacun sait quand agir.** Laissez le temps de lire une instruction avant de passer à la suivante.
 
+La voix est trop faible ou absente malgré cet essai ? Suivez nos [vérifications du volume et de la sortie audio](/blog/narration-loup-garou-son-faible-absent/) pour isoler le problème avant de distribuer les rôles.
+
 Choisissez une personne pour aider à manipuler le téléphone si nécessaire. Cela ne lui donne pas le droit de consulter les rôles des autres ni d’interpréter leurs choix.
 
 ## Expliquer seulement ce qui sert à la première partie

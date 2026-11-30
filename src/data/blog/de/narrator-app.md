@@ -38,6 +38,8 @@ Prüft vor der ersten Nacht diese Punkte:
 - **Geheime Informationen bleiben verborgen.** Legt den Bildschirm nicht offen vor die Gruppe, wenn er eine Rolle oder vertrauliche Aktion zeigt.
 - **Jeder hat Zeit zu handeln.** Lasst die jeweilige Person eine Anweisung lesen, bevor ihr fortfahrt.
 
+Ist die Stimme weiterhin zu leise oder stumm? Unsere [Hilfe bei fehlendem Erzählerton](/de/blog/werwolf-erzaehler-kein-ton/) führt euch vor der Rollenverteilung durch die Prüfung von Lautstärke und Audioausgabe.
+
 Bestimmt bei Bedarf jemanden, der bei der Bedienung hilft. Diese Aufgabe erlaubt nicht, fremde Rollen anzusehen oder Entscheidungen anderer Spieler zu deuten.
 
 ## Nur die Regeln für die erste Partie erklären

@@ -18,7 +18,7 @@ Before setting up the phone, use our [official Werewolf download links for Andro
 
 ## Looking for a Mafia narrator app?
 
-If your group knows Mafia and wants a phone to run the narration, Werewolf Undercover offers a Werewolf-themed game for that kind of evening. On the [US App Store](https://apps.apple.com/us/app/werewolf-mafia-impostor-game/id6740009341), it is listed as **Werewolf – Mafia Impostor Game**. Use the roles and instructions included in the app; do not expect it to narrate any custom Mafia ruleset.
+If your group knows Mafia and wants a phone to run the narration, Werewolf Undercover offers a Werewolf-themed game for that kind of evening. On the [US App Store](https://apps.apple.com/us/app/mafia-party-game-werewolf/id6740009341), it is listed as **Mafia party game - Werewolf**. Use the roles and instructions included in the app; do not expect it to narrate any custom Mafia ruleset.
 
 Before assigning any secret roles, explain the wolf and village teams, then introduce the powers selected for this game. Walk through a sample night call together while nobody has a character to conceal. Our [Mafia vs Werewolf comparison](/en/blog/mafia-vs-werewolf/) covers the differences to check before dealing.
 
@@ -45,6 +45,8 @@ Check these details before the first night:
 - **Notifications are silenced.** A private message or incoming call can interrupt an instruction.
 - **Secret information stays private.** Do not leave the screen facing the group when it displays a role or confidential action.
 - **Players have time to act.** Let each person read an instruction before moving on.
+
+Is the voice still quiet or silent? Follow our [narrator audio troubleshooting guide](/en/blog/werewolf-narrator-audio-no-sound/) to check volume and output before assigning roles.
 
 Choose someone to help operate the phone if needed. That does not give them permission to look at other players’ roles or interpret their decisions.
 

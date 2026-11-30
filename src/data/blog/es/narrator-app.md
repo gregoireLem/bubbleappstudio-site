@@ -38,6 +38,8 @@ Comprobad estos detalles antes de la primera noche:
 - **La información secreta sigue siendo privada.** No dejéis la pantalla a la vista del grupo cuando muestre un rol o una acción confidencial.
 - **Cada persona tiene tiempo para actuar.** Dejad que lea la instrucción antes de continuar.
 
+¿La voz sigue baja o no se oye? Consultad las [comprobaciones de volumen y salida de audio](/es/blog/narracion-hombres-lobo-sin-sonido/) para acotar el problema antes de repartir los roles.
+
 Elegid a alguien para ayudar a manejar el teléfono si hace falta. Esa tarea no le permite mirar los roles ajenos ni interpretar las decisiones de los demás.
 
 ## Explicar lo necesario para la primera partida
