@@ -46,6 +46,8 @@ Im Beispiel wäre eine klare Aussage: „Ich bin die Seherin. Erste Nacht, Anna:
 
 Den Unterschied zwischen einer erlaubten Behauptung und dem Vorzeigen eines Beweises erklärt [Darf man bei Werwolf seine Rolle verraten?](/de/blog/werwolf-rolle-verraten/). Dort findest du auch Hinweise zum Aufdecken nach dem Ausscheiden.
 
+Behauptet eine andere Person ebenfalls, die Seherin zu sein, vergleicht die Nächte und genannten Ergebnisse, ohne Karten zu verlangen. [Zwei behaupten, die Seherin zu sein: Wem glaubt ihr?](/de/blog/werwolf-zwei-seherinnen-wem-glauben/) zeigt widersprüchliche Aussagen und passende Fragen an beide Personen.
+
 ## Drei Fehler, die du vermeiden kannst
 
 Halte jemanden nicht allein deshalb für unschuldig, weil er dir glaubt. Beschuldige nicht die ganze Runde auf einmal: Nenne zuerst dein Ergebnis und dann deinen Vorschlag für die Abstimmung. Gehe außerdem nicht davon aus, nach einer Offenlegung automatisch geschützt zu sein. Prüft, welche Fähigkeiten vorhanden sind und welche Grenzen sie haben.

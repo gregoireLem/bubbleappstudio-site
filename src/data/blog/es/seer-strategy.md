@@ -46,6 +46,8 @@ En el ejemplo, podrías decir: «Soy la Vidente. Primera noche, Ana: no es lobo.
 
 Para distinguir un anuncio permitido de una prueba mostrada a la mesa, lee [¿Puedes revelar tu rol en Hombres Lobo?](/es/blog/revelar-rol-hombres-lobo/). También explica qué conviene comprobar sobre las revelaciones tras una eliminación.
 
+Si otra persona también dice ser la Vidente, comparad las noches y los resultados anunciados sin exigir cartas. La guía [Dos jugadores dicen ser la Vidente: ¿a quién creer?](/es/blog/dos-videntes-hombres-lobo-a-quien-creer/) analiza dos relatos contradictorios y propone preguntas para ambos.
+
 ## Tres errores que puedes evitar
 
 No consideres inocente a alguien solo porque te crea. Evita acusar a toda la mesa a la vez: explica primero tu resultado y después tu propuesta de voto. Tampoco des por hecho que revelar tu rol garantiza protección; comprueba qué poderes hay y cuáles son sus límites.

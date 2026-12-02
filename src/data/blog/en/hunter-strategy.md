@@ -2,15 +2,15 @@
 translationKey: hunter-strategy
 locale: en
 slug: werewolf-hunter-role
-title: "Hunter in Werewolf: When to Shoot and How to Choose"
-description: "Learn what the Hunter does in Werewolf, how to prepare a target, and why revenge can hurt the village. Includes a worked example and rules to check."
+title: "What Does the Hunter Do in Werewolf? Classic and One Night"
+description: "The Hunter takes another player down when eliminated. Compare the Pact’s immediate choice with One Night’s vote-based effect, then prepare a useful target."
 category: Roles & strategy
 image: /assets/roles/hunter.png
 published: "2026-10-29"
 ---
 The **Hunter** can take another player down when eliminated. To help the village, think about that choice during the discussion: your loudest accuser is not necessarily a Werewolf.
 
-This guide covers the Hunter in classic games played over several rounds. Your edition or app determines exactly when the ability activates.
+The target depends on your edition: the Pact gives the eliminated Hunter an immediate choice, while One Night Ultimate Werewolf uses the Hunter’s vote. Your edition or app determines the exact procedure.
 
 ## When does the Hunter shoot?
 
@@ -19,6 +19,14 @@ In the [official rulebook for The Werewolves of Miller’s Hollow: The Pact, pag
 Separate preparing your choice from taking the action. Build your suspicions while you can still participate in the discussion, then wait for the moderator or app to tell you to resolve your ability.
 
 Our [Werewolf rules guide](/en/blog/how-to-play-werewolf/) places this in the wider game structure. If you are playing a one-night format, use its own rules: our [One Night vs classic Werewolf comparison](/en/blog/one-night-vs-classic-werewolf/) explains the distinction.
+
+## What does the Hunter do in One Night Ultimate Werewolf?
+
+Under [Bezier Games’ official rules, page 5](https://cdn.shopify.com/s/files/1/0740/4855/files/ONUW_rules-updated_for_BGG.pdf?337=#page=5), if the Hunter dies, the person the Hunter pointed at during voting also dies, regardless of that person’s vote total. The Hunter is on the village team and does not wake at night.
+
+For example, Pat has the Hunter card at the final vote and points at Lee. If Pat dies, Lee also dies through the Hunter’s ability, even without enough votes to die from the vote count alone. Pat does not select a new target after seeing the outcome. If Pat survives, the Hunter’s ability does not eliminate Lee; the normal vote result still applies.
+
+That differs from choosing a target after elimination in the Pact. The remaining advice and worked example below concern the classic format with several days and nights.
 
 ## Prepare a target before you are eliminated
 

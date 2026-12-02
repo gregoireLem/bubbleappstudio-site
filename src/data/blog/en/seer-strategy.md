@@ -46,6 +46,8 @@ In the example, a clear claim would be: “I am the Seer. Night one, Ana: not a 
 
 For the difference between making a permitted claim and showing proof to the table, read [Can you reveal your role in Werewolf?](/en/blog/can-you-reveal-your-role-in-werewolf/). It also covers what to check about reveals after elimination.
 
+If another player also claims Seer, compare the nights and claimed results without demanding cards. [Two players claim Seer: who should you believe?](/en/blog/werewolf-two-seer-claims/) walks through conflicting accounts and questions to ask both players.
+
 ## Three mistakes to avoid
 
 Do not assume someone is innocent just because they believe you. Avoid accusing the whole table at once: explain your result first, then your proposed vote. Finally, do not assume that revealing your role guarantees protection. Check which powers are in play and what their limits are.

@@ -46,6 +46,8 @@ Dans l’exemple précédent, une annonce claire serait : « Je suis la Voyante.
 
 Pour distinguer une annonce autorisée d’une preuve montrée à la table, consultez le guide [Peut-on révéler son rôle au Loup-garou ?](/blog/reveler-son-role-loup-garou/). Il précise aussi les points à vérifier après une élimination.
 
+Si quelqu’un revendique aussi la Voyante, comparez les nuits et les résultats annoncés sans réclamer de carte. Notre guide [Deux joueurs se disent Voyante : qui croire ?](/blog/deux-voyantes-loup-garou-qui-croire/) détaille cette situation avec deux récits contradictoires.
+
 ## Trois erreurs à éviter
 
 Ne confondez pas une personne qui vous croit avec une personne innocente. N’accusez pas tout le groupe d’un seul coup : exposez d’abord votre résultat, puis votre proposition de vote. Enfin, ne comptez pas sur une protection automatique parce que vous vous êtes révélé ; les pouvoirs présents et leurs limites doivent être vérifiés.

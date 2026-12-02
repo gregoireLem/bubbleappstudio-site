@@ -6,17 +6,17 @@
   ],
   "en": [
     "no-cards",
-    "roles",
-    "narrator-script"
+    "narrator-script",
+    "roles"
   ],
   "es": [
     "rules",
-    "android-iphone-install",
-    "narrator-script"
+    "narrator-script",
+    "narrator-app"
   ],
   "de": [
     "narrator-script",
-    "team-building",
-    "funny-narrator-lines"
+    "funny-narrator-lines",
+    "team-building"
   ]
 }
