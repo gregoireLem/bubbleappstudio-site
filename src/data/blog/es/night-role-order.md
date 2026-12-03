@@ -43,6 +43,8 @@ Tampoco des por hecho que la primera noche no tiene víctima. Nuestro [guion cas
 
 ## Anotar elecciones y resultados por separado
 
+Si un gesto puede señalar a dos personas, confirma el objetivo antes de anotarlo. La guía para [señalar un objetivo de noche sin hablar](/es/blog/mafia-hombres-lobo-senalar-objetivo-noche/) propone un ensayo previo y un ejemplo de corrección discreta.
+
 Dedica una línea a cada fase y utiliza tres columnas: **llamada completada**, **elección recibida** y **efecto pendiente de resolver**. Mantén la hoja fuera de la vista de los jugadores. Añade el número de la noche para no confundir una víctima anterior con la actual.
 
 Ejemplo inventado: los Lobos eligen a Carmen y, después, la Bruja usa su poción de curación sobre esa víctima en una versión que lo permite. Si ya has escrito «Carmen eliminada» como resultado definitivo, podrías anunciarlo por error. Anota «objetivo: Carmen» y registra la curación por separado. Resuelve la noche antes de preparar el anuncio.

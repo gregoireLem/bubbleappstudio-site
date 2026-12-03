@@ -43,6 +43,8 @@ Ne supposez pas non plus que la première nuit se déroule sans victime. Notre [
 
 ## Une fiche qui distingue choix et résultat
 
+Si un geste semble désigner deux personnes, confirmez la cible avant de la noter. Notre guide pour [désigner une cible la nuit sans parler](/blog/loup-garou-mafia-designer-cible-nuit/) propose un essai avant la partie et un exemple de correction discrète.
+
 Sur votre aide-mémoire, prévoyez une ligne par phase et trois colonnes : **appel terminé**, **choix reçu**, **effet à résoudre**. Gardez cette fiche hors de la vue des joueurs. Notez aussi le numéro de la nuit pour ne pas relire une ancienne cible.
 
 Exemple inventé : les Loups désignent Camille, puis la Sorcière utilise son soin sur cette victime dans une règle qui le permet. Si vous avez déjà noté « Camille éliminée » comme un résultat définitif, vous risquez de l’annoncer par erreur. Écrivez plutôt « cible : Camille », puis notez séparément la décision de soin. Résolvez la nuit avant de préparer votre annonce.

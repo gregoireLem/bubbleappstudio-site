@@ -43,6 +43,8 @@ Do not assume the first night has no victim. Our [two-team house-rule script](/e
 
 ## Track choices separately from outcomes
 
+If a gesture could mean either of two players, confirm the target before recording it. Our guide to [silent night signals in Mafia and Werewolf](/en/blog/mafia-werewolf-night-signals/) includes a pre-game rehearsal and an example of a discreet correction.
+
 Give each phase a line on your checklist, with three columns: **call completed**, **choice received** and **effect to resolve**. Keep it out of the players’ sight. Add the night number so you cannot mistake an old target for tonight’s choice.
 
 Here is an invented example: the Werewolves choose Camille, then the Witch uses a healing potion on that victim under rules that allow it. If you have already written “Camille eliminated” as a final result, you might announce it by mistake. Write “target: Camille” instead, then record the healing decision separately. Resolve the night before preparing your announcement.

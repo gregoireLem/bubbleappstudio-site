@@ -43,6 +43,8 @@ Geht auch nicht automatisch davon aus, dass es in der ersten Nacht kein Opfer gi
 
 ## Entscheidungen und Ergebnisse getrennt notieren
 
+Könnte eine Geste zwei Personen meinen, bestätigt das Ziel, bevor ihr es notiert. Unser Leitfaden zu [lautlosen Zeichen in der Nacht](/de/blog/mafia-werwolf-nachts-ziel-zeigen/) enthält eine Übung vor dem Spiel und ein Beispiel für eine unauffällige Korrektur.
+
 Gebt jeder Phase eine Zeile mit drei Spalten: **Aufruf abgeschlossen**, **Wahl erhalten** und **Auswirkung noch zu prüfen**. Haltet das Blatt vor den Mitspielenden verborgen. Notiert außerdem die Nummer der Nacht, damit ihr kein früheres Ziel mit dem aktuellen verwechselt.
 
 Ein erfundenes Beispiel: Die Wölfe wählen Kim. Anschließend rettet die Hexe dieses Opfer mit ihrem Heiltrank, sofern eure Regeln das erlauben. Steht auf eurem Blatt bereits „Kim ausgeschieden“ als endgültiges Ergebnis, könntet ihr es versehentlich so verkünden. Notiert zunächst „Ziel: Kim“ und haltet die Heilung getrennt fest. Wertet die Nacht aus, bevor ihr die Ansage vorbereitet.
