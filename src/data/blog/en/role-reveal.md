@@ -22,6 +22,8 @@ Players may use that phrase for different actions. Before dealing roles, give th
 
 Sounding confident does not turn the first statement into proof. Equally, declining to name your role is not enough to establish that you are a wolf.
 
+An accidentally exposed card raises a different question. Our guide to [accidentally seeing a role in Mafia or Werewolf](/en/blog/mafia-werewolf-accidentally-saw-role/) explains how to contain the leak and choose a response based on when it happened.
+
 ## An example: continue the discussion without demanding cards
 
 Maya claims to be a Villager, then asks Paul to show his card “just to be sure.” The moderator can remind the whole table of the rule without confirming or denying Maya’s claim. The moderator settles the procedure, not which player sounds believable.

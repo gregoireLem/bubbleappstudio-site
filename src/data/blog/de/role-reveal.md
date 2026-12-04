@@ -22,6 +22,8 @@ Mit diesem Ausdruck können verschiedene Handlungen gemeint sein. Erklärt vor d
 
 Ein selbstsicherer Ton macht aus der ersten Aussage keinen Beweis. Umgekehrt reicht es auch nicht als Wolfsnachweis, wenn jemand seine Rolle nicht nennen möchte.
 
+Eine versehentlich aufgedeckte Karte ist ein anderer Fall. Unser Leitfaden zu [einer aus Versehen gesehenen Rolle](/de/blog/mafia-werwolf-rolle-versehentlich-gesehen/) erklärt, wie ihr die Information begrenzt und je nach Spielphase über das weitere Vorgehen entscheidet.
+
 ## Ein Beispiel: weiterdiskutieren, ohne Karten einzufordern
 
 Maya behauptet, Dorfbewohnerin zu sein, und fordert Paul auf, seine Karte „zur Sicherheit“ zu zeigen. Die Spielleitung kann die Regel für alle wiederholen, ohne Mayas Aussage zu bestätigen oder zu widerlegen. Sie klärt den Ablauf, nicht die Glaubwürdigkeit der Spielenden.

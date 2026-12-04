@@ -22,6 +22,8 @@ Cette expression peut désigner plusieurs gestes. Avant de distribuer, donnez au
 
 Le ton assuré d’une personne ne transforme pas sa première phrase en preuve. À l’inverse, refuser de nommer son rôle ne suffit pas à démontrer qu’on est Loup.
 
+Une carte retournée par maladresse pose une autre question. Notre guide sur [un rôle vu par erreur](/blog/role-vu-par-erreur-loup-garou/) explique comment limiter la fuite et choisir une reprise selon le moment de l’incident.
+
 ## Un exemple pour poursuivre le débat sans exiger les cartes
 
 Maya se dit Villageoise, puis demande à Paul de montrer sa carte « pour être sûr ». Le meneur peut rappeler la règle à toute la table, sans confirmer ni contester le rôle annoncé par Maya. Il arbitre la procédure, pas la crédibilité des joueurs.

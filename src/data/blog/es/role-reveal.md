@@ -22,6 +22,8 @@ Esa expresión puede referirse a acciones distintas. Antes de repartir los roles
 
 Hablar con seguridad no convierte la primera frase en una prueba. Del mismo modo, negarse a decir el rol no basta para demostrar que alguien es Lobo.
 
+Una carta descubierta por accidente plantea otra situación. La guía sobre [qué hacer si ves un rol por error](/es/blog/mafia-hombres-lobo-rol-visto-por-error/) explica cómo evitar que la información se difunda y decidir cómo continuar según el momento del incidente.
+
 ## Un ejemplo: continuar sin exigir que se enseñen las cartas
 
 Maya afirma ser Aldeana y le pide a Pablo que enseñe su carta «para estar seguros». El narrador puede recordar la regla a toda la mesa sin confirmar ni desmentir lo que Maya ha dicho. Su tarea es aclarar el procedimiento, no decidir quién resulta convincente.
