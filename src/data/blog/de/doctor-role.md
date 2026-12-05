@@ -41,6 +41,8 @@ In deinen privaten Notizen könnte „Nacht 2: Sam“ stehen. Daraus sollte nich
 
 Kehre morgens zu öffentlichen Hinweisen zurück: Was hat Sam gesagt, wie hat er abgestimmt und welche Antworten hat er erhalten? Ist er noch dabei, prüfe seine Argumente weiter, statt ihm automatisch zu vertrauen. Wenn du deine Rolle nennst, unterscheide deine Wahl von dem, was dir die Spielleitung tatsächlich mitgeteilt hat.
 
+Scheidet morgens niemand aus, trennt unser [Leitfaden zu Nächten ohne Opfer](/de/blog/mafia-werwolf-niemand-stirbt-nachts/) das öffentliche Ergebnis von geheimen Entscheidungen und Behauptungen.
+
 ## Arzt, Hexe und Wächter: mehr als verschiedene Namen
 
 Eine Gruppe, die den Arzt kennt, kann anderen schützenden Figuren begegnen. Lies unseren [Leitfaden zu den Tränken der Hexe](/de/blog/werwolf-hexe-traenke/) und den zum [Wächter in unserer App](/de/blog/werwolf-waechter-wen-schuetzen/) getrennt. Prüfe die verwendete Figur, statt ihr eine bekannte Heilungsregel zuzuweisen.

@@ -41,6 +41,8 @@ Tu nota privada puede decir «noche 2: Samuel». Eso no debe convertirse en «Sa
 
 Por la mañana, vuelve a los datos públicos: qué dijo Samuel, cómo votó y qué respuestas obtuvo. Si sigue jugando, continúa examinando sus argumentos en lugar de confiar automáticamente en él. Si decides anunciar tu rol, distingue tu elección de lo que el narrador te haya comunicado realmente.
 
+Si nadie queda eliminado al amanecer, la [guía de las noches sin víctimas](/es/blog/mafia-hombres-lobo-nadie-muere-noche/) distingue el resultado público de las decisiones secretas y las declaraciones de los jugadores.
+
 ## Médico, Bruja y Guardia: el nombre no basta
 
 Un grupo acostumbrado al Médico puede encontrarse con otros personajes protectores. Consulta por separado nuestra [guía de las pociones de la Bruja](/es/blog/bruja-hombres-lobo-pociones/) y la del [Guardia en nuestra aplicación](/es/blog/guardia-hombres-lobo-a-quien-proteger/). Lee el personaje que vais a usar en vez de trasladarle una antigua regla de curación.

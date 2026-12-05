@@ -41,6 +41,8 @@ Your private note might say “night 2: Sam.” That should not become “Sam is
 
 In the morning, return to public evidence: what Sam said, how he voted and the answers he received. If he is still playing, keep examining his reasoning instead of automatically trusting him. If you decide to claim your role, distinguish your choice from anything the moderator actually told you.
 
+If nobody is eliminated at dawn, our [guide to nights with no deaths](/en/blog/mafia-werewolf-no-one-dies-at-night/) separates the public result from private choices and players’ claims.
+
 ## Doctor, Witch and Guard: check more than the name
 
 A group used to the Doctor may encounter other protective characters. Read our [Witch potion guide](/en/blog/werewolf-witch-role-potions/) and the guide to [the Guard in our app](/en/blog/werewolf-guard-role/) separately. Check the character you are using instead of transferring an old healing rule to a new name.

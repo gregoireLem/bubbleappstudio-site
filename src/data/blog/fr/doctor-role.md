@@ -41,6 +41,8 @@ Votre note privée peut dire « nuit 2 : Sam ». Elle ne doit pas devenir « Sam
 
 Au matin, revenez aux éléments publics : ce que Sam a dit, son vote et les réponses obtenues. S’il reste en jeu, poursuivez la discussion au lieu de lui accorder automatiquement votre confiance. Si vous décidez d’annoncer votre rôle, distinguez votre choix de ce que le meneur vous a réellement appris.
 
+Si personne n’est éliminé au réveil, notre [guide des nuits sans victime](/blog/loup-garou-personne-elimine-nuit/) distingue le résultat public des choix secrets et des déclarations des joueurs.
+
 ## Médecin, Sorcière et Garde : ne changez pas seulement le nom
 
 Une table habituée au Médecin peut rencontrer d’autres personnages protecteurs. Consultez séparément notre [guide des potions de la Sorcière](/blog/sorciere-loup-garou-potions-strategie/) et celui du [Garde dans notre application](/blog/garde-loup-garou-qui-proteger/). Vérifiez le texte du personnage retenu plutôt que de lui transférer une ancienne règle de soin.
