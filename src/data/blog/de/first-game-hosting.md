@@ -14,6 +14,8 @@ Sobald die Anweisungen klar sind, kannst du eine Begrüßung aus unseren [lustig
 
 Plant auch das frühe Ausscheiden ein: Unser Ratgeber für [ausgeschiedene Werwolf-Spieler](/de/blog/werwolf-ausgeschieden-was-tun/) bietet Ideen zum Zuschauen ohne Hinweise und für eine Pause bis zur nächsten Partie.
 
+Schicke schon vor dem Treffen eine [Einladung zum Mafia- oder Werwolf-Abend](/de/blog/einladung-mafia-werwolf-spieleabend/) mit klaren Uhrzeiten und der Frage, wer mitspielen oder zunächst zuschauen möchte. So kannst du die Teilnehmer zählen, bevor du die Rollen vorbereitest.
+
 ## Vor der Rollenverteilung: den Ablauf ausprobieren
 
 Stellt die Stühle so auf, dass alle einander sehen und hören können. Frage, wer zum ersten Mal spielt, ohne diese Personen den ganzen Abend darauf festzulegen. Wer zunächst nur zuschauen möchte, sollte das vor dem Zählen der Rollen entscheiden können.

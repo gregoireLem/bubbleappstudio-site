@@ -14,6 +14,8 @@ Une fois les consignes comprises, vous pouvez choisir une réplique parmi nos [p
 
 Prévoyez aussi ce qui se passe après une sortie : notre guide pour [les joueurs éliminés au Loup-garou](/blog/loup-garou-joueurs-elimines-attente/) propose des façons de suivre la partie sans donner d’indices, ou de faire une pause jusqu’à la suivante.
 
+Avant même d’accueillir les débutants, envoyez une [invitation à votre soirée Loup-garou](/blog/invitation-soiree-loup-garou-message/) qui précise les horaires et demande qui souhaite jouer. Vous pourrez compter les participants avant de préparer les rôles.
+
 ## Avant les rôles : montrer ce que les joueurs feront
 
 Installez le groupe de façon à ce que chacun voie et entende les autres. Demandez qui découvre le jeu, sans transformer la réponse en étiquette pour toute la soirée. Une personne peut préférer observer la première partie ; décidez-le avant de compter les rôles.

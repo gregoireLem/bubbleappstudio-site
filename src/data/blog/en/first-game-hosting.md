@@ -14,6 +14,8 @@ Once the instructions are clear, choose a welcome from our [funny narrator lines
 
 Plan for early exits too: our guide for [eliminated Werewolf players](/en/blog/werewolf-eliminated-players-what-to-do/) offers ways to follow the game without giving hints, or take a break until the next deal.
 
+Before your guests arrive, send a [Mafia or Werewolf game night invitation](/en/blog/mafia-werewolf-game-night-invitation/) with a clear start time and a request to RSVP as a player or spectator. That gives you a useful headcount before choosing roles.
+
 ## Before dealing roles, show players what they will do
 
 Arrange seats so everyone can see and hear each other. Ask who is new without treating that answer as their identity for the whole evening. Someone may prefer to watch the first game; settle that before counting player roles.

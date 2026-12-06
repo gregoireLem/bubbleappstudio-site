@@ -14,6 +14,8 @@ Cuando las instrucciones estén claras, puedes elegir una bienvenida entre nuest
 
 Prepara también qué hacer tras una salida: nuestra guía para [jugadores eliminados en Hombres Lobo](/es/blog/hombres-lobo-jugadores-eliminados-que-hacer/) propone observar sin dar pistas o descansar hasta el siguiente reparto.
 
+Antes de recibir al grupo, envía una [invitación para jugar a Mafia o Hombres Lobo](/es/blog/invitacion-noche-mafia-hombres-lobo/) con los horarios y pregunta quién quiere jugar y quién prefiere observar. Así podrás contar a los participantes antes de preparar los roles.
+
 ## Antes de repartir, muestra qué hará cada participante
 
 Coloca los asientos para que todos puedan verse y escucharse. Pregunta quién juega por primera vez, sin recordárselo durante toda la noche. Alguien puede preferir observar la primera partida: conviene decidirlo antes de contar los roles.
