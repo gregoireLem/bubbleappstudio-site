@@ -12,6 +12,8 @@ published: "2026-11-26"
 
 Dieser Leitfaden hilft euch beim Abstimmen in einer Runde vor Ort. Teams und Spielphasen erklären unsere [Werwolf-Regeln](/de/blog/werwolf-regeln/). Kennt eure Gruppe vor allem Mafia, zeigt der [Vergleich zwischen Mafia und Werwolf](/de/blog/mafia-oder-werwolf/), welche Unterschiede ihr prüfen solltet.
 
+Hat eure Ausgabe einen Hauptmann mit doppelter Stimme, zählt zuerst das Stimmgewicht und prüft dann den Gleichstand. Unser [Hauptmann-Ratgeber für Werwolf](/de/blog/werwolf-hauptmann-doppelte-stimme/) zeigt ein Beispiel mit sieben Abstimmenden und acht Stimmen.
+
 ## Klärt vor der ersten Abstimmung fünf Fragen
 
 - **Wer darf abstimmen?** Zählt die nach euren Rollen stimmberechtigten Personen. Eine Spielleitung außerhalb der Teams erhält keine zusätzliche Stimme.

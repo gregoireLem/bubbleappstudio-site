@@ -12,6 +12,8 @@ published: "2026-11-26"
 
 Esta guía sirve para organizar la votación cuando jugáis juntos en persona. Para conocer los bandos y las fases, consulta las [reglas de Hombres Lobo](/es/blog/como-jugar-hombres-lobo/). Si el grupo conoce sobre todo Mafia, nuestra [comparación entre Mafia y Hombres Lobo](/es/blog/mafia-o-hombres-lobo/) explica qué diferencias conviene revisar.
 
+Si vuestra edición incluye un Capitán con voto doble, contad el peso de los votos antes de declarar un empate. La [guía del Capitán en Hombres Lobo](/es/blog/capitan-hombres-lobo-voto-doble/) incluye un ejemplo con siete votantes y ocho votos.
+
 ## Aclarad cinco cuestiones antes de votar
 
 - **¿Quién puede votar?** Contad a quienes tengan derecho a hacerlo según los roles en juego. Un narrador ajeno a los bandos no aporta un voto adicional.

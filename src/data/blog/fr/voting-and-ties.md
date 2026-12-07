@@ -12,6 +12,8 @@ published: "2026-11-26"
 
 Ce guide aide à organiser le vote d’une partie en présentiel. Pour les équipes et les phases du jeu, commencez par les [règles du Loup-garou](/blog/regles-loup-garou/). Si vos amis connaissent surtout Mafia, notre [comparatif Mafia et Loup-garou](/blog/mafia-ou-loup-garou/) explique les différences à vérifier.
 
+Si votre édition utilise le Capitaine, comptez le poids des voix avant de conclure à une égalité. Notre [guide du Capitaine et de son double vote](/blog/capitaine-loup-garou-double-vote/) propose un exemple avec sept votants et huit voix.
+
 ## Avant le premier vote, précisez cinq choses
 
 - **Qui vote ?** Comptez les personnes encore autorisées à voter selon les rôles en jeu. Un meneur extérieur aux équipes ne devient pas une voix supplémentaire.

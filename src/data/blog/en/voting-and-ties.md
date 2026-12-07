@@ -12,6 +12,8 @@ published: "2026-11-26"
 
 This guide covers running a vote when friends play in the same room. Start with our [Werewolf rules](/en/blog/how-to-play-werewolf/) for teams and phases. If your group usually plays Mafia, the [Mafia vs Werewolf comparison](/en/blog/mafia-vs-werewolf/) explains which differences to check.
 
+If your edition includes an elected Sheriff with extra voting power, count weighted votes before deciding whether there is a tie. Our [Werewolf Sheriff guide](/en/blog/werewolf-sheriff-double-vote/) works through an example with seven voters and eight votes.
+
 ## Settle five questions before the first vote
 
 - **Who can vote?** Count the players entitled to vote under the roles in play. A moderator outside the teams does not become an extra voter.
