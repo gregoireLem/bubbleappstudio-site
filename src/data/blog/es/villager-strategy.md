@@ -12,6 +12,8 @@ Para jugar bien como Aldeano en Hombres Lobo, **recuerda una acción concreta, p
 
 Esta guía trata del Aldeano normal, sin habilidades especiales, en una partida presencial. El equipo del pueblo también puede incluir personajes con poderes. Nuestra [guía de roles](/es/blog/roles-hombres-lobo/) explica las diferencias.
 
+Después del resultado, revisa también las elecciones de los demás. La guía para [analizar los votos en Mafia y Hombres Lobo](/es/blog/analizar-votos-mafia-hombres-lobo/) muestra cómo releer una votación sin dar por inocentes a todos los que votaron contra un lobo.
+
 ## ¿Qué hace un Aldeano normal?
 
 En las reglas habituales, el Aldeano intenta que el pueblo elimine a los Lobos mediante la votación. De noche mantiene los ojos cerrados y no realiza ninguna acción especial. De día participa en el debate y vota mientras siga en juego. Sigue las instrucciones de tu versión para las eliminaciones y las condiciones de victoria.

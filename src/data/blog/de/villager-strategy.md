@@ -12,6 +12,8 @@ Um als Dorfbewohner bei Werwolf gut mitzuspielen, **merke dir eine konkrete Hand
 
 Dieser Leitfaden behandelt den gewöhnlichen Dorfbewohner ohne Sonderfähigkeit in einer Runde vor Ort. Zum Dorfteam können auch Figuren mit Fähigkeiten gehören. Unser [Rollenüberblick](/de/blog/werwolf-rollen/) erklärt die Unterschiede.
 
+Schau dir nach dem Ergebnis auch die Entscheidungen der anderen an. Unser Ratgeber zum [Auswerten von Abstimmungen bei Mafia und Werwolf](/de/blog/mafia-werwolf-abstimmungen-auswerten/) zeigt, warum eine Stimme gegen einen Wolf nicht automatisch Unschuld beweist.
+
 ## Was macht ein gewöhnlicher Dorfbewohner?
 
 Nach verbreiteten Regeln versucht der Dorfbewohner, die Werwölfe durch die Abstimmung des Dorfes aus dem Spiel zu bringen. Nachts hält er die Augen geschlossen und führt keine besondere Aktion aus. Tagsüber diskutiert er mit und stimmt ab, solange er noch im Spiel ist. Für das Ausscheiden und die Siegbedingungen gelten die Anweisungen eurer Version.

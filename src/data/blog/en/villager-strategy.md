@@ -12,6 +12,8 @@ To play Villager well in Werewolf, **remember a specific action, ask for the rea
 
 This guide covers the ordinary Villager with no special ability in an in-person game. The village team can also include characters with powers. Our [roles guide](/en/blog/werewolf-roles-explained/) explains the difference.
 
+After the result, revisit other players’ choices too. Our [Mafia and Werewolf vote analysis guide](/en/blog/mafia-werewolf-vote-analysis/) shows how to read a past ballot without automatically clearing everyone who voted against a wolf.
+
 ## What does a regular Villager do?
 
 Under common rules, a Villager works to have the Werewolves eliminated through the village vote. At night, they keep their eyes closed and take no special action. By day, they join the discussion and vote while still in the game. Follow your version’s instructions for eliminations and win conditions.

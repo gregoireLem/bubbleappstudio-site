@@ -12,6 +12,8 @@ Pour bien jouer Villageois au Loup-garou, **retenez une action précise, demande
 
 Ce guide concerne le Villageois ordinaire, sans capacité spéciale, dans une partie en présentiel. Le camp du village peut aussi comprendre des personnages à pouvoirs. Pour les distinguer, consultez notre [guide des rôles](/blog/roles-loup-garou/).
 
+Après le résultat, revenez aussi sur les choix des autres joueurs. Notre guide pour [analyser les votes au Loup-garou](/blog/analyser-votes-loup-garou/) montre comment relire un scrutin sans innocenter automatiquement ceux qui ont voté contre un loup.
+
 ## Quel est le rôle du simple Villageois ?
 
 Dans les règles courantes, le Villageois cherche à faire éliminer les Loups par le vote du village. La nuit, il garde les yeux fermés et n’effectue pas d’action spéciale. Le jour, il participe au débat et au vote tant qu’il est en jeu. Suivez les consignes de votre version pour les conditions de victoire et les éliminations.
