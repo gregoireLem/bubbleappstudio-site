@@ -2,7 +2,7 @@
   "fr": [
     "narrator-app",
     "android-iphone-install",
-    "narrator-script"
+    "funny-narrator-lines"
   ],
   "en": [
     "no-cards",
@@ -11,8 +11,8 @@
   ],
   "es": [
     "rules",
-    "narrator-script",
-    "narrator-app"
+    "narrator-app",
+    "narrator-script"
   ],
   "de": [
     "narrator-script",
