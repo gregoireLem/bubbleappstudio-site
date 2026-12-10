@@ -12,6 +12,8 @@ To moderate Werewolf, prepare **one clear prompt for each phase and a private pl
 
 This original Bubble App Studio script is for a home game with ordinary Villagers and Werewolves only, plus a moderator who belongs to neither team. It does not reproduce a publisher’s rulebook or our app’s dialogue. Adding special powers requires additional prompts for their timing and effects.
 
+Playing **One Night Ultimate Werewolf** instead? Jump to [the One Night narration resources](#looking-for-a-one-night-ultimate-werewolf-script) before using the classic prompts below.
+
 For a little humour between phases, try our [12 funny narrator lines](/en/blog/funny-werewolf-narrator-lines/). They add flavour around the instructions without giving away secret roles.
 
 Keep identities and outcomes in one place with our [printable moderator sheet](/en/blog/printable-werewolf-moderator-sheet/). The blank PDF complements this read-aloud script with private player and round notes.
@@ -81,3 +83,13 @@ Eliminated players can now share what they noticed. Before another game, deal al
 [Stellar Factory’s role guide](https://playwerewolf.co/pages/character-roles) also describes the moderator as responsible for the game’s flow and tracking players. The wording and house-rule choices above are our proposal; adapt them before play. To add characters, start with our [roles guide](/en/blog/werewolf-roles-explained/).
 
 If everyone wants to play, our Werewolf Undercover app provides narration for a group gathered in person. Find it on [the App Store](https://apps.apple.com/app/id6740009341) or [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover), then read our [narrator app guide](/en/blog/werewolf-narrator-app/). When using the app, follow its instructions for your game.
+
+## Looking for a One Night Ultimate Werewolf script?
+
+Use [Bézier Games’ official One Night narration PDF](https://cdn.shopify.com/s/files/1/0740/4855/files/ONUW_Online_Narration.pdf?v=1665571388). It provides a basic example and prompts for individual roles. The publisher’s [One Night product page](https://beziergames.com/products/one-night-ultimate-werewolf) also links to its companion narration and wake-order list.
+
+**Do not use the “Later nights” section above for One Night.** That game has one night followed by discussion and a final vote. There is no sequence of night attacks and daytime eliminations to repeat. For example, asking the wolves to choose a nighttime victim would import an action from our classic house game into the wrong format.
+
+Before starting, match the narration to the characters and options you selected. Read any special instructions for those roles and check the vote and victory rules in the same edition. Our [One Night vs classic Werewolf guide](/en/blog/one-night-vs-classic-werewolf/) explains the differences in more detail.
+
+Werewolf Undercover by Bubble App Studio is a separate game; the app links above are not the companion app for your One Night box.
