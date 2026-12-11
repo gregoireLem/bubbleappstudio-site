@@ -2,23 +2,31 @@
 translationKey: witch-potions
 locale: de
 slug: werwolf-hexe-traenke
-title: "Hexe bei Werwolf: Wann setzt du deine Tränke ein?"
-description: "Spiele die Hexe bei Werwolf mit Bedacht: Heiltrank, Gifttrank, Regelunterschiede und ein Rechenbeispiel für deine Entscheidung in der Nacht."
+title: "Hexe bei Werwolf: Rolle, Tränke und Regeln erklärt"
+description: "Was macht die Hexe bei Werwolf? Erfahre, wie Heiltrank und Gifttrank funktionieren, welche Regeln variieren und wann du deine Tränke einsetzen solltest."
 category: Rollen und Strategie
 image: /assets/roles/witch.png
 published: "2026-10-24"
 ---
-Wenn du bei Werwolf die Hexe spielst, trenne zwei Fragen: **Wen möchtest du im Spiel behalten, und gegen wen hast du genügend Hinweise?** Eine Antwort auf die erste Frage beantwortet nicht automatisch die zweite. Entscheidend ist, was deine Wahl für die nächste Diskussion und Abstimmung bedeutet.
+**Die Hexe hat zwei Tränke: Mit dem Heiltrank rettet sie das Opfer der Wölfe, mit dem Gifttrank kann sie eine Person eliminieren. Jeder Trank ist in der unten beschriebenen Version einmal pro Partie verfügbar.** Ob Selbstheilung und beide Tränke in derselben Nacht erlaubt sind, hängt von eurer Ausgabe ab.
 
 Dieser Leitfaden behandelt Entscheidungen in einer gemeinsamen Spielrunde vor Ort. Die genauen Regeln hängen von eurer Ausgabe oder App ab. Klärt sie vor der Rollenverteilung, damit eine Regelfrage in der Nacht nicht deine Figur verrät.
 
 ## Was kann die Hexe bei Werwolf?
 
-In der von [Asmodee beschriebenen Version](https://www.asmodee.fr/les-roles-des-loups-garous-de-thiercelieux-que-vous-allez-adorer/) hat sie zwei einmalige Tränke: das Wolfsopfer retten oder jemanden eliminieren. Selbstheilung und beide Tränke in derselben Nacht sind erlaubt.
+In der von [Asmodee beschriebenen Version](https://www.asmodee.fr/les-roles-des-loups-garous-de-thiercelieux-que-vous-allez-adorer/) zeigt die Spielleitung der Hexe nachts, wen die Wölfe angegriffen haben. Die Hexe entscheidet, ob sie einen noch vorhandenen Trank einsetzen möchte. Sie darf auch nichts tun.
 
-Letzteres gilt nicht überall: [Wolfy erlaubt nur einen Trank pro Nacht](https://help.wolfy.net/fr/article/jouer-la-sorciere-1vt9r64/). Übernehmt Regeln deshalb nicht ungeprüft aus einem anderen Spiel. Bei Werwolf Undercover gelten die angezeigten Anweisungen eurer Partie; die folgenden Beispiele beschreiben nicht die Einstellungen der App.
+- **Wie oft darf sie heilen oder vergiften?** Je einmal pro Partie, nicht einmal pro Nacht. Heilung und Gift sind getrennte Vorräte.
+- **Darf sie sich selbst retten?** Ja, in der zitierten Asmodee-Version, wenn die Wölfe sie angreifen und ihr Heiltrank noch übrig ist.
+- **Darf sie beide Tränke in derselben Nacht einsetzen?** Bei Asmodee ja. [Wolfy erlaubt dagegen nur einen Trank pro Nacht](https://help.wolfy.net/fr/article/jouer-la-sorciere-1vt9r64/).
+
+**Beispiel:** Du rettest Lea mit dem Heiltrank und behältst den Gifttrank. In der nächsten Nacht kannst du in dieser Version niemanden mehr heilen; dein Gift ist aber weiterhin verfügbar. Du musst es nicht sofort einsetzen.
+
+Übernehmt Regeln nicht ungeprüft aus einem anderen Spiel. Bei Werwolf Undercover gelten die angezeigten Anweisungen eurer Partie; die folgenden Beispiele beschreiben nicht die Einstellungen der App.
 
 ## Drei Fragen vor deiner Entscheidung
+
+Trenne zwei Fragen: **Wen möchtest du im Spiel behalten, und gegen wen hast du genügend Hinweise?** Eine Antwort auf die erste Frage beantwortet nicht automatisch die zweite. Entscheidend ist, was deine Wahl für die nächste Diskussion und Abstimmung bedeutet.
 
 - **Was hast du noch übrig?** Behalte frühere Aktionen im Kopf. Frage nicht laut in die Runde, wenn du unsicher bist, ob du eine Möglichkeit bereits verbraucht hast.
 - **Was weißt du wirklich?** Eine Information der Spielleitung, die Behauptung eines Mitspielers und dein eigenes Bauchgefühl sind unterschiedliche Dinge.
