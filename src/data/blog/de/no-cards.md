@@ -10,7 +10,7 @@ published: "2026-09-15"
 ---
 Für einen Werwolf-Abend braucht ihr kein Kartenset. Ihr benötigt eine geheime Rollenverteilung, einen klaren Wechsel zwischen Nacht und Tag und eine Gruppe, die Lust aufs Bluffen hat. Ein Smartphone kann die Erzählung übernehmen, während alle gemeinsam im Raum spielen.
 
-Werwolf Undercover ist für 5 bis 18 Spieler ausgelegt und ersetzt die Karten durch eine App. Damit lässt sich auch dann eine Runde vorbereiten, wenn beim Treffen mit Freunden, beim WG-Abend oder beim Familienbesuch niemand ein Brettspiel dabeihat.
+Werwolf Undercover ersetzt die Karten durch eine App. Prüft vor der Einladung im [App Store](https://apps.apple.com/app/id6740009341) oder bei [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover), wie viele Spieler eure Version unterstützt. Damit lässt sich auch dann eine Runde vorbereiten, wenn beim Treffen mit Freunden, beim WG-Abend oder beim Familienbesuch niemand ein Brettspiel dabeihat.
 
 Plant ihr einen Halloween-Abend? Entdeckt [fünf einfache Halloween-Spiele für Freunde](/de/blog/halloween-spiele-freunde/), mit Werwolf als Hauptspiel und weiteren Ideen für Abwechslung am Abend.
 

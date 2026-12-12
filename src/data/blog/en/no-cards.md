@@ -10,7 +10,7 @@ published: "2026-09-15"
 ---
 You do not need a Werewolf deck to organize a game night. You need a way to assign secret roles, a clear sequence for night and day, and a group ready to bluff. A phone narrator can guide the game while everyone plays together in the same room.
 
-Werewolf Undercover is designed for 5–18 players and replaces the physical cards with an app. It is a practical setup for an apartment hangout, a college game night, or a family gathering where nobody brought a board game.
+Werewolf Undercover replaces the physical cards with an app. Before inviting your group, check the player limits for your version on the [App Store](https://apps.apple.com/app/id6740009341) or [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover). It is a practical setup for an apartment hangout, a college game night, or a family gathering where nobody brought a board game.
 
 Planning a Halloween gathering? Explore [five easy Halloween party games for friends](/en/blog/halloween-party-games-friends/), with Werewolf as a main activity and ideas to mix up the evening.
 

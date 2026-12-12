@@ -10,7 +10,7 @@ published: "2026-09-15"
 ---
 Pas besoin d’un paquet de cartes pour organiser un Loup-garou. Il faut un moyen d’attribuer les rôles en secret, une alternance claire entre nuit et jour, et des joueurs prêts à bluffer. Un téléphone peut assurer la narration pendant que le groupe joue dans la même pièce.
 
-Loup-garou Undercover est conçu pour 5 à 18 joueurs et remplace les cartes physiques par une application. C’est une façon de lancer une partie lors d’un dîner entre amis, d’une soirée étudiante ou d’une réunion de famille, même si personne n’a apporté de jeu de société.
+Loup-garou Undercover remplace les cartes physiques par une application. Avant de réunir votre groupe, vérifiez le nombre de joueurs accepté par votre version sur l’[App Store](https://apps.apple.com/app/id6740009341) ou [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover). C’est une façon de lancer une partie lors d’un dîner entre amis, d’une soirée étudiante ou d’une réunion de famille, même si personne n’a apporté de jeu de société.
 
 Vous préparez le 31 octobre ? Retrouvez [cinq jeux faciles pour Halloween entre amis](/blog/jeux-halloween-entre-amis/), avec le Loup-garou comme activité principale et des idées pour varier la soirée.
 

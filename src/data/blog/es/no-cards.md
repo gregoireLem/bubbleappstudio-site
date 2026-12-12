@@ -10,7 +10,7 @@ published: "2026-09-15"
 ---
 No necesitas una baraja de hombres lobo para organizar una noche de juegos. Necesitas asignar roles en secreto, seguir una secuencia de noche y día y reunir a personas dispuestas a engañar. Un teléfono puede ofrecer la narración mientras el grupo juega en la misma habitación.
 
-Hombre lobo Undercover está diseñado para 5–18 jugadores y sustituye las cartas físicas por una aplicación. Puede servir para una cena con amigos, una reunión universitaria o una tarde en familia en la que nadie haya traído un juego de mesa.
+Hombre lobo Undercover sustituye las cartas físicas por una aplicación. Antes de reunir al grupo, comprobad cuántos jugadores admite vuestra versión en el [App Store](https://apps.apple.com/app/id6740009341) o en [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover). Puede servir para una cena con amigos, una reunión universitaria o una tarde en familia en la que nadie haya traído un juego de mesa.
 
 ¿Preparáis una noche de Halloween? Descubrid [cinco juegos de Halloween para amigos](/es/blog/juegos-halloween-amigos/), con Hombres Lobo como actividad principal y otras ideas para variar durante la noche.
 
