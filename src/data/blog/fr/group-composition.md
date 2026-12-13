@@ -16,7 +16,7 @@ Voici une méthode pour choisir la composition avant la soirée, sans refaire to
 
 Faites une liste des personnes présentes au début de la partie. Séparez les joueurs, le meneur éventuel et les personnes qui souhaitent seulement observer. Une arrivée prévue plus tard ne doit pas être comptée comme un rôle déjà occupé.
 
-Vérifiez ensuite les limites de votre boîte ou de votre application. Elles ne sont pas interchangeables. Si le groupe dépasse la capacité de la version utilisée, prévoyez des groupes séparés, chacun avec un dispositif de narration adapté, ou choisissez une autre activité.
+Vérifiez ensuite les limites de votre boîte ou de votre application. Elles ne sont pas interchangeables. Si le groupe dépasse la capacité de la version utilisée, prévoyez des groupes séparés, chacun avec un dispositif de narration adapté, ou choisissez une autre activité. Entre collègues, notre [guide du Loup-garou en team building](/blog/loup-garou-team-building-icebreaker/) explique comment répartir vingt personnes autour de deux tables.
 
 Le bon contrôle est simple : **une place dans la partie, un rôle attribué selon les règles**. Le meneur ne doit pas recevoir par accident le dernier rôle secret destiné au village.
 

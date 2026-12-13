@@ -2,15 +2,15 @@
 translationKey: team-building
 locale: es
 slug: hombres-lobo-team-building-romper-hielo
-title: "Hombres lobo para team building: rompe el hielo con hasta 18 jugadores"
-description: "Rompe el hielo entre compañeros con Hombre lobo Undercover: un juego sin cartas para 5–18 personas y consejos para organizar una actividad de equipo."
+title: "Hombres Lobo para romper el hielo en un team building"
+description: "Organiza una partida presencial de Hombres Lobo sin cartas con tus compañeros. Prepara una o dos mesas y prueba una pregunta para abrir el debate."
 category: Team building
 image: /assets/roles/villager.png
 published: "2026-09-15"
 ---
-Imagina que un compañero normalmente reservado dirige la defensa del pueblo, o que alguien de otro departamento inventa una historia que sorprende a todos. Una partida de hombres lobo puede mostrar otra faceta de las personas con las que trabajamos, lejos de las reuniones y los cargos.
+**Para romper el hielo entre compañeros, sentaos en círculo y dejad que el móvil narre la partida de Hombres Lobo.** Con Hombre lobo Undercover podéis jugar sin cartas. Abrid el debate con una pregunta que cualquiera pueda contestar sin revelar su rol.
 
-**Hombre lobo Undercover reúne de 5 a 18 jugadores sin cartas y utiliza un teléfono como narrador.** Como actividad presencial de team building, proporciona un motivo compartido para conversar: un pueblo, roles secretos y lobos que descubrir.
+«Carla, ibas a votar en contra de Álex y ahora lo defiendes. ¿Qué te ha hecho cambiar de opinión?». Hasta quien acaba de incorporarse al equipo puede comentar algo que todos habéis presenciado.
 
 ## Un rompehielos con un tema de conversación
 
@@ -30,11 +30,11 @@ Los miembros del pueblo comparan hipótesis antes de votar. Una acusación basad
 
 La partida ofrece oportunidades para escuchar, explicar un razonamiento y revisar una opinión. Sigue siendo un juego: no hace falta convertir cada voto en una lección de gestión. Puede bastar una conversación distendida después de revelar los personajes.
 
-## Un teléfono y hasta 18 jugadores
+## ¿Cuántas personas caben en cada mesa?
 
-Hombre lobo Undercover admite **de 5 a 18 jugadores por partida**, de modo que un grupo de compañeros puede compartir el mismo pueblo. La aplicación sustituye las cartas y proporciona la narración; las conversaciones ocurren entre las personas presentes.
+Contad a quienes quieran jugar y probad a configurar la partida con ese número de personas en el móvil que vais a usar. ¿Sois cinco? Según la [ficha de la App Store](https://apps.apple.com/app/id6740009341), en el iPhone se puede jugar a partir de cinco personas. En Android, comprobad antes del encuentro cuántos jugadores admite vuestra versión.
 
-Colocad las sillas en círculo, cargad el teléfono y comprobad que todos lo oyen. Con 18 jugadores, cuidad especialmente los turnos de palabra. Si hay más de 18 participantes, organizad grupos separados: el límite se aplica a cada partida.
+Si sois veinte, pedid a quienes estén más lejos entre sí que intenten conversar. Si tienen que levantar la voz, probad con **dos mesas de diez**. Para jugar a la vez, usad un móvil por mesa y separad los grupos para que cada uno oiga su propia narración. Si solo tenéis un móvil, jugad por turnos.
 
 ## Cómo organizar la actividad
 

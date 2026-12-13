@@ -16,7 +16,7 @@ Here is a way to plan your setup before game night. For individual powers, see o
 
 List the people who will be present when the game starts. Separate players, any moderator and people who would rather watch. Someone arriving later should not count as an occupied player slot.
 
-Next, check the limits of your box or app. Different versions do not necessarily support the same group sizes. If your group exceeds the version’s capacity, arrange separate groups with suitable narration for each, or choose another activity.
+Next, check the limits of your box or app. Different versions do not necessarily support the same group sizes. If your group exceeds the version’s capacity, arrange separate groups with suitable narration for each, or choose another activity. For a work event, our [Werewolf team building guide](/en/blog/werewolf-team-building-icebreaker/) shows how to split twenty coworkers into two groups.
 
 Use this simple check: **one place in the game, one role assigned under its rules**. The moderator should not accidentally receive the last secret role intended for the village.
 

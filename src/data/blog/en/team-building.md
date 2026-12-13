@@ -2,15 +2,15 @@
 translationKey: team-building
 locale: en
 slug: werewolf-team-building-icebreaker
-title: "Werewolf for Team Building: An Icebreaker for Up to 18 Players"
-description: "Break the ice with Werewolf Undercover, a card-free game for 5–18 coworkers. Discover a different side of your team and learn how to host an in-person session."
+title: "How to Host a Werewolf Team Building Game at Work"
+description: "Run an in-person Werewolf icebreaker with coworkers. Check your group size, set up one or two tables and use a sample question to start the first discussion."
 category: Team building
 image: /assets/roles/villager.png
 published: "2026-09-15"
 ---
-Picture a usually quiet coworker leading the village’s defense, or someone from another department delivering a bluff that surprises the whole room. A game of Werewolf can give colleagues a chance to see each other differently, outside meetings and job titles.
+**For an in-person Werewolf icebreaker, seat volunteers in a circle and let one phone narrate the game.** With Werewolf Undercover, you can leave the cards at home. Give the group a question anyone can answer without revealing a role.
 
-**Werewolf Undercover brings 5–18 players together without cards, using a phone as the narrator.** For an in-person team building activity, it gives everyone a shared reason to talk: a village, secret roles, and werewolves to uncover.
+“Casey, you were about to vote for Alex. Now you’re defending them. What changed your mind?” Even a coworker on their first day can join in by asking about something everyone just heard.
 
 ## An icebreaker with a built-in conversation starter
 
@@ -30,11 +30,11 @@ On the village team, players compare theories before voting. An accusation gives
 
 The game creates opportunities to listen, explain a line of reasoning, and reconsider an opinion. It can remain a game, though: every vote does not need to become a management lesson. A relaxed conversation after the reveal can be enough.
 
-## One phone, up to 18 players
+## How many coworkers can play at one table?
 
-Werewolf Undercover supports **5–18 players in one game**, so a group of coworkers can join the same village. The app replaces physical cards and provides narration. The conversation happens among the people in the room.
+Count the people who want to play and try setting up a game for that group on the phone you’ll use. Only five volunteers? According to the [App Store](https://apps.apple.com/app/id6740009341), you can play on an iPhone with as few as five people. On Android, check the group size in your installed version before the event.
 
-Arrange chairs in a circle, charge the phone, and make sure everyone can hear it. With 18 players, pay extra attention to speaking turns so the loudest voices do not dominate. For more than 18 participants, organize separate groups; 18 is the limit for each game.
+For a group of twenty, have the two people sitting farthest apart try talking across the circle. If they have to raise their voices, try **two tables of ten**. To play at the same time, give each table its own phone and separate the groups so the narrators don’t drown each other out. With one phone, let the groups take turns.
 
 ## How to host a team building session
 

@@ -2,15 +2,15 @@
 translationKey: team-building
 locale: fr
 slug: loup-garou-team-building-icebreaker
-title: "Loup-garou en team building : un icebreaker jusqu’à 18 joueurs"
-description: "Brisez la glace entre collègues avec Loup-garou Undercover : un jeu sans cartes pour 5 à 18 joueurs, des échanges spontanés et des conseils d’animation."
+title: "Comment animer un Loup-garou en team building ?"
+description: "Brisez la glace entre collègues avec un Loup-garou sans cartes. Préparez la salle, choisissez entre une ou deux tables et lancez le premier débat."
 category: Team building
 image: /assets/roles/villager.png
 published: "2026-09-15"
 ---
-Un collègue habituellement discret prend la défense du village. Une autre personne improvise une histoire que personne n’avait vue venir. Autour d’une partie de Loup-garou, on peut découvrir ses collègues sous un autre jour, loin des réunions et des intitulés de poste.
+**Pour jouer au Loup-garou entre collègues, installez les volontaires en cercle et laissez un téléphone raconter la partie.** Avec Loup-garou Undercover, vous pouvez jouer sans cartes. Pour briser la glace, proposez une première question à laquelle chacun peut répondre sans dévoiler son rôle.
 
-**Loup-garou Undercover se joue de 5 à 18 personnes, sans cartes, avec un téléphone comme narrateur.** Pour un team building en présentiel, il offre une activité commune autour de laquelle engager la conversation. Le principe : un village, des rôles secrets et des loups à démasquer ensemble.
+« Camille, tu allais voter contre Alex et tu viens de le défendre. Qu’est-ce qui t’a fait changer d’avis ? » Même un collègue qui vient d’arriver dans l’équipe peut rebondir sur cet échange.
 
 ## Un icebreaker qui donne un sujet à tout le monde
 
@@ -30,11 +30,11 @@ Côté village, les joueurs confrontent leurs hypothèses avant de voter. Une ac
 
 La partie donne ainsi des occasions de pratiquer l’écoute, d’expliquer son raisonnement et de réviser son avis. L’objectif reste de jouer : il n’est pas nécessaire de conclure chaque vote par une leçon de management. Un échange amusé après la révélation peut suffire.
 
-## Jusqu’à 18 joueurs autour d’un téléphone
+## Combien de collègues par table ?
 
-Avec une capacité de **5 à 18 joueurs**, Loup-garou Undercover permet à un groupe de collègues de partager la même partie. L’application remplace les cartes et assure la narration ; les discussions se déroulent entre les personnes présentes.
+Comptez les personnes qui veulent jouer, puis testez la configuration avec cet effectif sur le téléphone prévu. Vous êtes cinq ? La [fiche App Store](https://apps.apple.com/app/id6740009341) indique qu’une partie sur iPhone peut commencer à cinq. Sur Android, vérifiez l’effectif accepté par votre version avant la rencontre.
 
-Prévoyez des sièges en cercle, un téléphone chargé et un volume audible par tous. À 18, veillez particulièrement aux tours de parole pour que les voix les plus fortes ne monopolisent pas les débats. Au-delà de 18 participants, organisez des groupes séparés : la limite s’applique à chaque partie.
+À vingt, faites un test depuis les deux sièges les plus éloignés. Si vous devez hausser la voix pour vous entendre, essayez **deux tables de dix**. Pour jouer en même temps, prévoyez un téléphone par table et éloignez les deux groupes pour que chacun entende sa propre narration. Si vous n’avez qu’un téléphone, faites jouer les groupes à tour de rôle.
 
 ## Comment animer la session
 

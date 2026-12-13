@@ -2,15 +2,15 @@
 translationKey: team-building
 locale: de
 slug: werwolf-teambuilding-eisbrecher
-title: "Werwolf beim Teambuilding: ein Eisbrecher für bis zu 18 Spieler"
-description: "Lerne Kollegen spielerisch kennen: Werwolf Undercover als Eisbrecher für 5 bis 18 Spieler, ohne Karten. Mit Tipps für eine gemeinsame Runde vor Ort."
+title: "Werwolf beim Teambuilding – so gelingt die erste Runde"
+description: "Werwolf als Eisbrecher im Kollegenkreis spielen. Prüft die Gruppengröße, plant einen oder zwei Tische und startet mit einer Beispielfrage in die Diskussion."
 category: Teambuilding
 image: /assets/roles/villager.png
 published: "2026-09-15"
 ---
-Stell dir vor, ein sonst stiller Kollege übernimmt die Verteidigung des Dorfes. Oder jemand aus einer anderen Abteilung erzählt eine Geschichte, mit der niemand gerechnet hat. Eine Runde Werwolf kann Gelegenheit geben, Kollegen von einer anderen Seite kennenzulernen, abseits von Besprechungen und Berufsbezeichnungen.
+**Für eine Runde Werwolf beim Teambuilding setzt ihr euch im Kreis zusammen und lasst ein Handy die Spielleitung übernehmen.** Mit Werwolf Undercover braucht ihr keine Karten. Zum Einstieg hilft eine Frage, die jeder beantworten kann, ohne die eigene Rolle zu verraten.
 
-**Werwolf Undercover bringt 5 bis 18 Spieler ohne Karten zusammen und nutzt ein Smartphone als Erzähler.** Als Teambuilding-Aktivität vor Ort liefert es einen gemeinsamen Gesprächsanlass: ein Dorf, geheime Rollen und Wölfe, die enttarnt werden müssen.
+„Kim, eben wolltest du noch gegen Alex stimmen. Jetzt verteidigst du Alex. Was hat dich umgestimmt?“ Auch wer erst seit heute im Team ist, kann zu dieser Beobachtung etwas sagen.
 
 ## Ein Eisbrecher mit Gesprächsstoff
 
@@ -30,11 +30,11 @@ Im Dorf vergleichen die Spieler ihre Vermutungen, bevor sie abstimmen. Ein Verda
 
 So entstehen Gelegenheiten, zuzuhören, einen Gedankengang zu erklären und eine Meinung zu überdenken. Trotzdem darf es ein Spiel bleiben: Nicht jede Abstimmung braucht eine Lektion über Zusammenarbeit. Ein lockerer Austausch nach dem Aufdecken kann genügen.
 
-## Ein Smartphone, bis zu 18 Spieler
+## Wie viele Personen können an einem Tisch mitspielen?
 
-Werwolf Undercover unterstützt **5 bis 18 Spieler pro Partie**. Eine Gruppe von Kollegen kann damit im selben Dorf spielen. Die App ersetzt die Karten und übernimmt die Erzählung; die Gespräche finden zwischen den Menschen im Raum statt.
+Zählt alle, die mitspielen möchten, und probiert die Gruppengröße vorab auf dem vorgesehenen Handy aus. Ihr seid zu fünft? Laut [App Store](https://apps.apple.com/app/id6740009341) könnt ihr auf dem iPhone ab fünf Personen spielen. Prüft bei Android vor dem Treffen, welche Gruppengröße eure installierte Version zulässt.
 
-Stellt Stühle im Kreis auf, ladet das Smartphone und achtet auf eine gut hörbare Lautstärke. Bei 18 Spielern sind faire Redeanteile besonders wichtig. Bei mehr als 18 Teilnehmern bildet ihr getrennte Gruppen: Die Grenze gilt für jede einzelne Partie.
+Bei einer Gruppe von zwanzig Personen könnt ihr testen, ob sich zwei Leute an gegenüberliegenden Seiten des Kreises gut verstehen. Müssen sie dafür laut werden, probiert **zwei Tische mit je zehn Personen** aus. Für gleichzeitige Partien braucht jeder Tisch ein eigenes Handy. Stellt die Tische so weit auseinander, dass jede Gruppe nur ihre eigene Spielleitung hört. Mit einem Handy spielen die Gruppen nacheinander.
 
 ## So gestaltet ihr die Teamrunde
 

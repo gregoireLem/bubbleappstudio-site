@@ -16,7 +16,7 @@ Este método te ayudará a preparar la partida. Para conocer cada poder, consult
 
 Haz una lista de las personas que estarán presentes al empezar. Separa a los jugadores, al narrador si lo hay y a quienes prefieran observar. Una persona que llegará más tarde no debe contar como una plaza ya ocupada.
 
-Comprueba después los límites de tu caja o aplicación. No todas las versiones admiten el mismo número de participantes. Si el grupo supera esa capacidad, prepara grupos separados con una narración adecuada para cada uno o elige otra actividad.
+Comprueba después los límites de tu caja o aplicación. No todas las versiones admiten el mismo número de participantes. Si el grupo supera esa capacidad, prepara grupos separados con una narración adecuada para cada uno o elige otra actividad. Si jugáis con compañeros de trabajo, la [guía de Hombres Lobo para team building](/es/blog/hombres-lobo-team-building-romper-hielo/) explica cómo repartir a veinte personas en dos mesas.
 
 La comprobación básica es esta: **una plaza en la partida, un rol asignado según las reglas**. Evita que quien narra reciba por error el último personaje secreto destinado a la aldea.
 

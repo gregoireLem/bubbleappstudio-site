@@ -16,7 +16,7 @@ Diese Methode hilft bei der Vorbereitung eurer Runde. Einzelne Fähigkeiten erkl
 
 Schreibt auf, wer beim Start dabei ist. Unterscheidet zwischen Spielenden, einer möglichen Spielleitung und Personen, die lieber zuschauen. Wer erst später kommt, sollte nicht als bereits besetzter Platz eingeplant werden.
 
-Prüft anschließend die Grenzen eurer Box oder App. Nicht jede Version unterstützt dieselbe Gruppengröße. Seid ihr zu viele, plant getrennte Gruppen mit jeweils passender Spielleitung oder Erzählhilfe, oder wählt eine andere Aktivität.
+Prüft anschließend die Grenzen eurer Box oder App. Nicht jede Version unterstützt dieselbe Gruppengröße. Seid ihr zu viele, plant getrennte Gruppen mit jeweils passender Spielleitung oder Erzählhilfe, oder wählt eine andere Aktivität. Für einen Teamtag zeigt euch unser [Leitfaden zu Werwolf beim Teambuilding](/de/blog/werwolf-teambuilding-eisbrecher/), wie ihr zwanzig Personen auf zwei Tische verteilen könnt.
 
 Als einfache Kontrolle gilt: **ein Platz in der Runde, eine Rolle nach den Spielregeln**. Die Spielleitung sollte nicht versehentlich die letzte geheime Rolle erhalten, die für das Dorf vorgesehen war.
 
