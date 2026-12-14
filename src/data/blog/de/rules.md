@@ -12,7 +12,11 @@ Werwolf ist ein Spiel mit geheimen Rollen. Die meisten Spieler gehören zum Dorf
 
 ## Die erste Runde vorbereiten
 
-Setzt euch im Kreis zusammen, damit alle einander hören können. Für eine klassische Runde braucht ihr eine Spielleitung; alternativ könnt ihr eine App mit Erzählerfunktion nutzen. Werwolf Undercover unterstützt 5 bis 18 Spieler und übernimmt die Erzählung per Smartphone. Beginnt mit wenigen Sonderrollen.
+Setzt euch im Kreis zusammen, damit alle einander hören können. Wenn eine Person die Runde leitet und selbst nicht mitspielt, braucht ihr für fünf Rollen sechs Personen am Tisch.
+
+**Kann man Werwolf zu fünft spielen?** Ja, mit Werwolf Undercover auf dem iPhone übernimmt das Handy die Spielleitung und alle fünf können mitspielen. Spielt zum Beispiel mit einem Werwolf, einer Seherin, einer Hexe und zwei Dorfbewohnern.
+
+Laut [App Store](https://apps.apple.com/app/id6740009341) können auf dem iPhone 5 bis 25 Personen mitspielen. Prüft bei Android vor dem Spieleabend, wie viele Spieler eure installierte Version zulässt.
 
 Erklärt Teams und Siegbedingungen, bevor die geheimen Rollen verteilt werden. Jeder muss seine Figur unbemerkt kennenlernen können. Vereinbart die Diskussionsdauer, den Umgang mit Gleichständen und ob ausgeschiedene Rollen aufgedeckt werden. Diese Regeln unterscheiden sich je nach Version; folgt in der App den dortigen Anweisungen.
 

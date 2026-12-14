@@ -12,7 +12,11 @@ Le Loup-garou est un jeu de déduction sociale : la majorité des joueurs appart
 
 ## Préparer la première partie
 
-Installez les joueurs en cercle pour que chacun puisse entendre les autres. Dans une partie traditionnelle, choisissez un narrateur ; avec une application, suivez sa narration. Loup-garou Undercover accueille 5 à 18 joueurs et utilise le téléphone comme narrateur. Commencez avec peu de rôles spéciaux.
+Installez-vous en cercle pour que tout le monde s’entende. Si l’un de vous anime la partie sans jouer, il faut être six autour de la table pour distribuer cinq rôles.
+
+**Peut-on jouer au Loup-garou à cinq ?** Oui, avec Loup-garou Undercover sur iPhone, le téléphone assure la narration et vous jouez tous les cinq. Essayez par exemple un Loup-garou, une Voyante, une Sorcière et deux Villageois.
+
+La [fiche App Store](https://apps.apple.com/app/id6740009341) indique de 5 à 25 joueurs sur iPhone. Sur Android, vérifiez le nombre de joueurs accepté par votre version avant de réunir le groupe.
 
 Expliquez les équipes et les conditions de victoire avant la distribution secrète des rôles. Chacun doit découvrir son personnage à l’abri des regards. Convenez du temps de discussion, du traitement des égalités et de la révélation éventuelle des rôles après élimination. Ces points changent selon les versions : dans l’application, suivez les indications affichées.
 
