@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "xyz.bubbleappstudio.werewolfundercover",
+      "sha256_cert_fingerprints": [
+        "C9:34:9E:84:D0:FB:7F:62:17:B2:FC:EF:AC:EB:A3:E3:72:AE:D4:C1:51:31:EB:53:75:96:03:1A:64:15:45:D8",
+        "FA:13:35:F5:AF:8A:CD:3D:EE:2E:C3:96:97:AB:C7:E9:DE:5F:7B:D7:C8:EB:74:E6:2B:C1:8F:35:6F:5B:15:33"
+      ]
+    }
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["BJZ7557FC4.bubble.app.studio.Colo-Camp"],
+        "components": [{ "/": "/table/" }]
+      }
+    ]
+  }
+}
