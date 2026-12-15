@@ -29,101 +29,102 @@
     img { width: clamp(72px, 14svh, 108px); height: auto; border-radius: 24%; box-shadow: 0 12px 32px #0005 }
     h1 { margin: 1rem 0 .6rem; font-size: clamp(1.7rem, 8vw, 2rem); line-height: 1.15; letter-spacing: -.04em }
     p { margin: 0; color: #e8dfdf; text-wrap: balance }
-    a { color: #ffce7b; display: inline-block; font-weight: 650; text-underline-offset: .25rem; padding: .8rem }
+    .stores { display: grid; gap: .75rem; margin-top: 1.6rem }
+    a {
+      display: block;
+      padding: 1rem .75rem;
+      color: #170f18;
+      background: #fffaf2;
+      border-radius: 1rem;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    a:active { background: #e8dfdf }
     a:focus-visible { outline: 3px solid #ffce7b; outline-offset: 3px }
-    #join { display: block; margin-top: 1.6rem; color: #170f18; background: #fffaf2; border-radius: 1rem; text-decoration: none; font-weight: 750; padding: 1rem }
-    footer { margin-top: 2rem; font-size: .96rem }
-    footer p { color: #c3bac7 }
+    #help { margin-top: 1.5rem; font-size: .96rem; color: #c3bac7 }
   </style>
 </head>
 <body>
   <main>
     <img src="/assets/wolfo.png" alt="" width="108" height="108">
     <h1>Werewolf Undercover</h1>
-    <p id="guide">Scan the QR code on the main phone with the game’s scanner.</p>
-    <a id="join" hidden></a>
-    <footer>
-      <p id="install"></p>
-      <a id="ios" rel="noreferrer" href="https://apps.apple.com/app/id6740009341">App Store</a>
-      <a id="android" rel="noreferrer" href="https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover">Google Play</a>
-    </footer>
+    <p id="guide">Install the game on this phone, then scan the QR code again.</p>
+    <div class="stores">
+      <a id="ios" rel="noreferrer" href="https://apps.apple.com/app/id6740009341">Download on the App Store</a>
+      <a id="android" rel="noreferrer" href="https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover">Get it on Google Play</a>
+    </div>
+    <p id="help">Already installed? Tap “Join a table” in the game and scan the code.</p>
   </main>
   <script>
+    // The camera opens the game directly on supported installations.
+    // The fallback page only offers HTTPS store links and never reads the invitation.
     const translations = {
       fr: [
         'Loup-Garou Undercover',
-        'Active le Bluetooth pour jouer avec un téléphone de chaque côté de la table.',
-        'Rejoindre la table',
-        'Pas encore le jeu ? Installe-le, puis reviens ici pour rejoindre la table.',
-        'Scanne le QR code affiché sur le téléphone principal.'
+        'Installe le jeu sur ce téléphone, puis scanne à nouveau le QR code.',
+        'Télécharger sur l’App Store',
+        'Télécharger sur Google Play',
+        'Déjà installé ? Dans le jeu, touche « Rejoindre une table » et scanne le code.'
       ],
       en: [
         'Werewolf Undercover',
-        'Turn on Bluetooth to play with a phone on each side of the table.',
-        'Join the table',
-        'Don’t have the game yet? Install it, then come back here to join the table.',
-        'Scan the QR code shown on the main phone.'
+        'Install the game on this phone, then scan the QR code again.',
+        'Download on the App Store',
+        'Get it on Google Play',
+        'Already installed? Tap “Join a table” in the game and scan the code.'
       ],
       de: [
         'Werwolf Undercover',
-        'Schalte Bluetooth ein, um mit einem Handy auf jeder Seite des Tisches zu spielen.',
-        'Dem Tisch beitreten',
-        'Noch kein Spiel installiert? Installiere es und kehre dann hierher zurück, um beizutreten.',
-        'Scanne den QR-Code auf dem ersten Handy.'
+        'Installiere das Spiel auf diesem Handy und scanne dann den QR-Code erneut.',
+        'Im App Store laden',
+        'Bei Google Play herunterladen',
+        'Schon installiert? Tippe im Spiel auf „Einem Tisch beitreten“ und scanne den Code.'
       ],
       es: [
         'Hombre Lobo Undercover',
-        'Activa el Bluetooth para jugar con un teléfono a cada lado de la mesa.',
-        'Unirse a la mesa',
-        '¿Aún no tienes el juego? Instálalo y vuelve aquí para unirte a la mesa.',
-        'Escanea el código QR que aparece en el teléfono principal.'
+        'Instala el juego en este teléfono y vuelve a escanear el código QR.',
+        'Descargar en el App Store',
+        'Descargar en Google Play',
+        '¿Ya lo tienes? Toca «Unirse a una mesa» en el juego y escanea el código.'
       ],
       it: [
         'Lupo Mannaro Undercover',
-        'Attiva il Bluetooth per giocare con un telefono su ogni lato del tavolo.',
-        'Unisciti al tavolo',
-        'Non hai ancora il gioco? Installalo e torna qui per unirti al tavolo.',
-        'Scansiona il codice QR mostrato sul telefono principale.'
+        'Installa il gioco su questo telefono, poi scansiona di nuovo il codice QR.',
+        'Scarica su App Store',
+        'Scarica su Google Play',
+        'Hai già il gioco? Tocca «Unisciti a un tavolo» nel gioco e scansiona il codice.'
       ],
       ja: [
         '人狼 Undercover',
-        'Bluetoothをオンにして、テーブルの両側にスマホを1台ずつ置いて遊びましょう。',
-        'テーブルに参加',
-        'ゲームをインストールしたら、このページに戻ってテーブルに参加してください。',
-        'メインのスマホに表示されたQRコードを読み取ってください。'
+        'このスマホにゲームをインストールして、もう一度QRコードを読み取ってください。',
+        'App Storeでダウンロード',
+        'Google Playでダウンロード',
+        'インストール済みの場合は、ゲームで「テーブルに参加」をタップし、コードを読み取ってください。'
       ],
       ko: [
         '늑대인간 Undercover',
-        '블루투스를 켜고 테이블 양쪽에 휴대폰을 한 대씩 놓고 플레이하세요.',
-        '테이블 참여',
-        '아직 게임이 없나요? 설치한 뒤 이 페이지로 돌아와 테이블에 참여하세요.',
-        '메인 휴대폰에 표시된 QR 코드를 스캔하세요.'
+        '이 휴대폰에 게임을 설치한 다음 QR 코드를 다시 스캔하세요.',
+        'App Store에서 다운로드',
+        'Google Play에서 다운로드',
+        '이미 설치했나요? 게임에서 ‘테이블 참여’를 누르고 코드를 스캔하세요.'
       ]
     };
 
     const lang = navigator.language.split('-')[0];
     const locale = Object.hasOwn(translations, lang) ? lang : 'en';
-    const [title, description, action, install, scan] = translations[locale];
+    const [title, guide, appleLabel, playLabel, help] = translations[locale];
     document.documentElement.lang = locale;
     document.title = document.querySelector('h1').textContent = title;
-    const join = document.getElementById('join');
-    join.textContent = action;
-    document.getElementById('ios').hidden = /Android/i.test(navigator.userAgent);
-    document.getElementById('android').hidden = /iPhone|iPad|iPod/.test(navigator.userAgent)
-      || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+    document.getElementById('guide').textContent = guide;
+    document.getElementById('help').textContent = help;
 
-    // Keep the invitation in this tab so the user can return after installing.
-    // Only the explicit app button receives it. Store URLs are always static.
-    function showInvitation() {
-      const valid = !location.search && /^#wwtable:2:[a-f0-9]{16}:[a-f0-9]{64}$/.test(location.hash);
-      join.hidden = !valid;
-      if (valid) join.href = 'werewolfundercover://table/' + location.hash;
-      else join.removeAttribute('href');
-      document.getElementById('guide').textContent = valid ? description : scan;
-      document.getElementById('install').textContent = valid ? install : '';
-    }
-    showInvitation();
-    window.addEventListener('hashchange', showInvitation);
+    const ios = document.getElementById('ios');
+    const android = document.getElementById('android');
+    ios.textContent = appleLabel;
+    android.textContent = playLabel;
+    ios.hidden = /Android/i.test(navigator.userAgent);
+    android.hidden = /iPhone|iPad|iPod/.test(navigator.userAgent)
+      || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
   </script>
 </body>
 </html>
