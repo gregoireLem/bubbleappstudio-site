@@ -48,6 +48,8 @@ Erklärt Neulingen die Teams, die Abstimmung und die Fähigkeiten, die ihr tats�
 
 Fragt vor der Verteilung: „Wissen alle, wann sie die Augen schließen, wann sie sprechen dürfen und wie abgestimmt wird?“ Vermeidet danach Fragen, durch die jemand seine Rolle verraten müsste. In unserem [Rollenüberblick](/de/blog/werwolf-rollen/) könnt ihr die Fähigkeiten vor dem Start nachlesen.
 
+Spielt ihr mit der [Dorfquest](/de/blog/werwolf-dorfquests/)? Erinnert die Runde vor dem ersten Erwachen daran, dass alle, die einen Hinweis geben, danach bis zur Antwort des Dorfes schweigen müssen.
+
 Wenn ihr dieses Format ausprobieren möchtet, findet ihr [Werwolf Undercover im App Store](https://apps.apple.com/app/id6740009341) und [bei Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover).
 
 ## In der Diskussion alle zu Wort kommen lassen

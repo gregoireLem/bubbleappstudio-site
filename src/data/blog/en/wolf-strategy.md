@@ -63,4 +63,6 @@ After the game, ask what gave you away. A contradiction in your votes gives you 
 
 Review the [game rules](/en/blog/how-to-play-werewolf/) before starting. To play together with phone narration, find **Werewolf Undercover** on [the App Store](https://apps.apple.com/app/id6740009341) and [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover). Our [narrator app guide](/en/blog/werewolf-narrator-app/) covers sound setup and keeping roles private.
 
+If your group enables [Village Quest](/en/blog/werewolf-village-quests/) with Premium, the app can pick you to give a clue even when you’re a werewolf. Choose a clue that fits more than one answer, then stay silent until the village submits its guess.
+
 For your next game, choose one goal: be able to explain each vote using the public information available when you cast it.

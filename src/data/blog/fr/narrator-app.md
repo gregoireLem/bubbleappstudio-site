@@ -48,6 +48,8 @@ Avec des débutants, présentez les équipes, le vote et les pouvoirs réellemen
 
 Avant la distribution, demandez simplement : « Est-ce que tout le monde sait quand fermer les yeux, quand parler et comment voter ? » Après la distribution, évitez les questions qui obligeraient quelqu’un à révéler son rôle. Les pouvoirs peuvent être relus dans notre [guide des personnages](/blog/roles-loup-garou/).
 
+Si vous activez la [Quête du village](/blog/quetes-village-loup-garou/), rappelez avant le premier réveil que chaque joueur désigné doit garder le silence après son indice, jusqu’à la réponse du groupe.
+
 Pour découvrir ce fonctionnement, [téléchargez Loup-garou Undercover sur l’App Store](https://apps.apple.com/app/id6740009341) ou [sur Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover).
 
 ## Garder une bonne ambiance pendant les débats

@@ -48,6 +48,8 @@ Con principiantes, presentad los equipos, la votación y únicamente los poderes
 
 Antes del reparto, preguntad: «¿Todos sabemos cuándo cerrar los ojos, cuándo hablar y cómo votar?». Después, evitad preguntas que obliguen a revelar un personaje. Nuestra [guía de roles](/es/blog/roles-hombres-lobo/) sirve para repasar los poderes antes de empezar.
 
+Si activáis la [Misión de la aldea](/es/blog/misiones-aldea-hombres-lobo/), recordad antes del primer amanecer que quien dé una pista debe guardar silencio hasta que el grupo responda.
+
 Para probar este formato, descargad [Hombre lobo Undercover en el App Store](https://apps.apple.com/app/id6740009341) o [en Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover).
 
 ## Dar espacio a todos durante el debate

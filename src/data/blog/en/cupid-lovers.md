@@ -2,33 +2,30 @@
 translationKey: cupid-lovers
 locale: en
 slug: werewolf-cupid-lovers
-title: "Cupid in Werewolf: How the Lovers Role Works"
-description: "Understand Cupid’s choice, the lovers’ shared fate and a mixed couple’s winning objective. Includes a discussion example and checks for your game’s rules."
+title: "What Does Cupid Do in Werewolf? How the Lovers Win"
+description: "Can Cupid choose themselves? Does Cupid die if a Lover dies? Learn how the first-night choice works and when a Villager and a Werewolf can win together."
 category: Roles and strategy
 image: /assets/roles/cupid.png
 published: "2026-11-12"
 ---
-**Cupid chooses two lovers; becoming a lover adds a bond to a player’s role.** The crucial consequence is that one elimination can cause two. Depending on the couple’s teams, their winning objective may change too. Understand both your character and your bond before voting.
+**On the first night, Cupid picks two players to become Lovers and can choose themselves as one of the pair.** If either Lover is eliminated, the other dies immediately. A Villager and a Werewolf paired together win only if they’re the last two players alive.
 
-The rules below use **Le Pacte, an edition of The Werewolves of Miller’s Hollow**, as their reference. Follow the relevant instructions for other editions or a game in Werewolf Undercover. Our [roles guide](/en/blog/werewolf-roles-explained/) introduces the other characters.
+These rules come from *Le Pacte*, an edition of *The Werewolves of Miller’s Hollow*. Check the instructions for your edition or app before you play. Our [Werewolf roles guide](/en/blog/werewolf-roles-explained/) covers the other characters.
 
-## What does Cupid do on the first night?
+## Does Cupid die if a Lover dies?
 
-In the [official Le Pacte rulebook, page 9, in French](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf), Cupid selects two players at the start and may include themselves. This is not a fresh choice each night. If one lover is eliminated, the other dies immediately; neither may harm the other, even as a bluff.
+**Only if Cupid is the other Lover.** Imagine you’re Cupid and the village votes Noah out. What happens depends on the choice you made on the first night.
 
-The moderator should explain the bond to everyone before the choice. Before dealing roles, ask a simple check question: “If your partner is eliminated, what happens to you?” Players should not discover the consequence during a decisive vote.
+- **You chose Mia and Noah.** Mia dies with Noah. Their bond leaves you unharmed.
+- **You chose yourself and Noah.** You die with Noah. Mia is unaffected by the bond.
 
-## Who wins together?
+Cupid makes that choice once. The pair stays the same on later nights. Under the [official Le Pacte rules, page 9, in French](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf), neither Lover may harm the other, even as a bluff.
 
-[Asmodee’s introduction to Cupid, in French](https://www.asmodee.fr/les-roles-des-loups-garous-de-thiercelieux-que-vous-allez-adorer/) describes the **Villager–Werewolf couple**: to win together, they must eliminate every other player. Their bond is more than an agreement to back each other during discussion.
+## How do the Lovers win if they’re on opposite teams?
 
-Keep three pieces of information separate:
+Suppose Mia is a Villager, Noah is a Werewolf and a third player is still alive. The couple still has to get that last player out. Mia can’t vote against Noah, even to disguise their bond. If the others vote him out, she dies too. [Asmodee’s guide to Cupid, in French](https://www.asmodee.fr/les-roles-des-loups-garous-de-thiercelieux-que-vous-allez-adorer/) explains why this mixed pair needs to survive together and eliminate everyone else.
 
-- **Your role:** the actions you can take.
-- **Your partner:** the person whose survival is linked to yours.
-- **Your objective:** the winning condition that applies to the couple in your version.
-
-Recognising your partner does not by itself authorise you to inspect their card or secret screen. Check what your rules let you learn and communicate. If a power changes someone’s team during play, check how that affects victory too.
+You keep your original role when you become a Lover. Knowing who your partner is doesn’t automatically let you look at their card or phone screen. Check what your edition allows before sharing any information.
 
 ## How should Cupid choose the lovers?
 
@@ -40,9 +37,7 @@ Keep the choice within the fiction of the game. There is no need to match people
 
 ## An example of a useful defence
 
-Imagine Mia and Noah are lovers. For this example, Mia is a Villager and Noah is a Werewolf. That explanatory viewpoint does not mean the players have been shown every identity.
-
-During discussion, someone accuses Noah solely because he hesitated before voting. Mia can ask, “Which of Noah’s votes seems inconsistent to you?” That brings the discussion back to a specific point. Saying “Noah cannot be a Werewolf” is a different claim, and their bond does not prove it.
+Earlier in the same game, someone accuses Noah because he hesitated before voting. Mia can ask, “Which of Noah’s votes seems inconsistent to you?” That brings the discussion back to a specific point. Saying “Noah cannot be a Werewolf” is a different claim, and their bond does not prove it.
 
 The couple needs to consider their shared survival. Sacrificing a partner to appear independent is not a valid tactic under the rule described above. Our [Villager guide](/en/blog/werewolf-villager-role-strategy/) explains how to argue without treating suspicions as facts.
 
