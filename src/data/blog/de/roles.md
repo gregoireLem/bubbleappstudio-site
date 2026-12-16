@@ -2,21 +2,33 @@
 translationKey: roles
 locale: de
 slug: werwolf-rollen
-title: "Werwolf-Rollen erklärt: Dorfbewohner, Seherin, Hexe und mehr"
-description: "Verstehe die wichtigsten Werwolf-Rollen, ihre üblichen Fähigkeiten und erste Strategien. Wähle passende Figuren für deinen nächsten Spieleabend."
+title: "7 Werwolf-Rollen erklärt – wer macht was und wann?"
+description: "Wann kommt der Jäger zum Zug? Was macht die Hexe? Sieben Werwolf-Rollen mit ihren Aufgaben bei Nacht und am Tag, dazu ein Beispiel für eure erste Runde."
 category: Rollen und Strategie
 image: /assets/roles/seer.png
 published: "2026-09-15"
 ---
-Eine Werwolf-Rolle gibt dir ein Team, ein Ziel und manchmal eine besondere Aktion. Diese Unterschiede machen Gespräche interessant: Spieler wissen unterschiedliche Dinge, und nicht jeder zurückhaltende Mitspieler ist ein Wolf.
+**Die Werwölfe wählen nachts ein Opfer, die Seherin erfährt die Rolle einer Person ihrer Wahl und das Dorf stimmt am Tag ab.** Bei zwei Rollen kommt es besonders auf den Zeitpunkt an. Die Hexe kann das Opfer der Wölfe noch retten. Der Jäger kommt erst zum Zug, wenn er tatsächlich ausscheidet.
 
-Die folgenden Figuren werden auf der Website von Werwolf Undercover vorgestellt. Dieser Überblick beschreibt verbreitete Spielkonventionen, nicht sämtliche App-Einstellungen. Fähigkeiten, Reihenfolge und Siegbedingungen unterscheiden sich nach Version. Lest immer die Rollenbeschreibung eurer Partie.
+## Sieben Werwolf-Rollen auf einen Blick
+
+Die Übersicht folgt den [deutschen Spielregeln von *Werwölfe von Düsterwald*, Seiten 4 bis 8](https://asmodee-resources.azureedge.net/media/germanyprod/Regeln/Werw%C3%B6lfe_REGEL_DE.pdf). Spielt ihr mit Werwolf Undercover, gelten für eure Runde die Rollenbeschreibungen und Ansagen der App.
+
+- **Einfache Dorfbewohner** haben keine eigene Nachtaktion. Am Tag vergleichen sie Aussagen und stimmen mit ab.
+- **Werwölfe** einigen sich nachts auf ein Opfer und versuchen tagsüber, unerkannt zu bleiben.
+- **Die Seherin** erfährt jede Nacht die Rolle einer Person ihrer Wahl.
+- **Die Hexe** kann nachts mit ihrem Heiltrank das Opfer der Wölfe retten oder mit ihrem Gifttrank jemanden aus dem Spiel nehmen. Jeden Trank hat sie einmal pro Partie.
+- **Der Jäger** darf eine weitere Person bestimmen, die mit ihm ausscheidet, wenn ihn die Wölfe oder das Dorf aus dem Spiel nehmen.
+- **Amor** bestimmt in der ersten Nacht zwei Verliebte und darf sich selbst wählen. Scheidet eine der beiden Personen aus, scheidet die andere ebenfalls aus.
+- **Das kleine Mädchen** darf die Werwölfe heimlich mit halb geöffneten Augen beobachten, aber nur während ihrer Wachphase. Entdecken sie es, können sie es als Opfer wählen.
+
+Wer die Runde leitet, findet in der [Reihenfolge der Nachtphasen](/de/blog/werwolf-reihenfolge-nacht/) die passenden Aufrufe für die erste und die folgenden Nächte.
 
 ## Dorfbewohner: aus Gesprächen Hinweise gewinnen
 
 Ein gewöhnlicher Dorfbewohner hat meist keine Nachtaktion. Zuhören, Nachfragen und Abstimmen sind seine Werkzeuge. Merke dir, wer wen beschuldigt und welche Erklärungen sich ändern. Frage nach einer konkreten Stimmabgabe, statt einen unmöglichen Beweis der Unschuld zu verlangen.
 
-Ohne Sonderfähigkeit bist du nicht einflusslos. Dorfbewohner verbinden Hinweise und prüfen, welche Geschichten zusammenpassen.
+Wenn jemand erst Lea verdächtigt und dann für Bens Ausschluss stimmt, frag nach dem Grund für den Wechsel. So bekommt die ganze Runde eine Erklärung, die sie mit dem bisherigen Gespräch vergleichen kann.
 
 Wie aus einem Verdacht eine hilfreiche Frage wird, zeigt unser [Strategieleitfaden für Dorfbewohner](/de/blog/werwolf-dorfbewohner-strategie/) anhand einer Anschuldigung, die vor der Abstimmung das Ziel wechselt.
 
@@ -38,15 +50,17 @@ Ein bekanntes Team löst nicht die ganze Partie. Beobachte Reaktionen und unters
 
 Wie du eine sinnvolle Zielperson auswählst und den Zeitpunkt für deine Aussage abwägst, zeigt unser [Strategieleitfaden für die Seherin](/de/blog/werwolf-seherin-strategie/) anhand von zwei Nächten.
 
-## Hexe und Jäger: auf den Zeitpunkt achten
+## Was macht die Hexe bei Werwolf?
 
-Die Hexe hat häufig begrenzte Möglichkeiten, jemanden zu retten oder zu eliminieren. Prüfe die Anzahl der Anwendungen, ob Selbstrettung erlaubt ist und wann du entscheiden musst. Diese Details können eine Nacht verändern.
+Die Spielleitung zeigt der Hexe nachts, wen die Wölfe ausgewählt haben. Die Hexe kann den Heiltrank einsetzen oder ihn für später aufheben. In der oben verlinkten Ausgabe darf sie sich selbst retten und auch beide Tränke in derselben Nacht verwenden.
 
-Unser [Leitfaden zu den Tränken der Hexe](/de/blog/werwolf-hexe-traenke/) hilft dir, Heilung und Gift abzuwägen, und erklärt Regelunterschiede sowie die Folgen eines falschen Ziels anhand eines Beispiels.
+Stell dir vor, du hast in der ersten Nacht Lea gerettet. In der zweiten Nacht wählen die Wölfe Ben. Dein Heiltrank ist aufgebraucht. Du kannst dein Gift noch einsetzen, aber damit rettest du Ben nicht. Unser [Leitfaden zu den Tränken der Hexe](/de/blog/werwolf-hexe-traenke/) hilft dir bei der Entscheidung.
 
-Der Jäger darf beim eigenen Tod häufig einen weiteren Spieler eliminieren, abhängig von den geltenden Regeln. Überlege rechtzeitig, welche Hinweise am stärksten sind. Eine dramatische Anschuldigung muss nicht gut begründet sein.
+## Wann kommt der Jäger zum Zug?
 
-Unser [Leitfaden zum Jäger](/de/blog/werwolf-jaeger-rolle/) erklärt den Auslöser seiner Fähigkeit, die Vorbereitung der Zielwahl und die Folgen einer falschen Zielwahl.
+**Entscheidend ist, ob der Jäger ausscheidet.** Nehmen wir an, Lea aus dem Beispiel ist die Jägerin. Weil die Hexe sie gerettet hat, bleibt Lea im Spiel. Sie darf in dieser Nacht niemanden mitnehmen.
+
+Stimmt das Dorf am nächsten Tag für Leas Ausschluss, darf sie beim Ausscheiden eine weitere Person mitnehmen. Welche Aussage aus der Diskussion würde ihre Wahl begründen? Im [Leitfaden zum Jäger](/de/blog/werwolf-jaeger-rolle/) kannst du diese Entscheidung an einem Beispiel durchspielen.
 
 ## Amor und kleines Mädchen: später hinzufügen
 

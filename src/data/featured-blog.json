@@ -5,8 +5,8 @@
     "funny-narrator-lines"
   ],
   "en": [
-    "no-cards",
     "narrator-script",
+    "no-cards",
     "roles"
   ],
   "es": [
@@ -17,6 +17,6 @@
   "de": [
     "narrator-script",
     "funny-narrator-lines",
-    "team-building"
+    "roles"
   ]
 }
