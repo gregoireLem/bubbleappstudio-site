@@ -2,19 +2,19 @@
 translationKey: moderator-sheet
 locale: en
 slug: printable-werewolf-moderator-sheet
-title: "Printable Werewolf moderator sheet: roles and round notes"
-description: "Download a PDF sheet for tracking roles, night choices and eliminations. A private, blank template to use alongside the rules of your Werewolf game."
+title: "Printable Werewolf Moderator Sheet (PDF) and Sample Round"
+description: "Print a one-page PDF to track Werewolf roles, votes and eliminations. See what to say during a tied vote and what to write down in private."
 category: Hosting a game
 image: /assets/roles/villager.png
 published: "2026-11-20"
 ---
-**To keep track of a Werewolf game, separate your player list from your record of events.** Our [printable moderator sheet PDF](/downloads/werewolf-moderator-sheet-en.pdf) fits on one A4 page: current roles at the top, choices and outcomes below. It is for a human moderator and should stay hidden from the players.
+**[Download the blank Werewolf moderator sheet (PDF)](/downloads/werewolf-moderator-sheet-en.pdf)**. Keep this A4 page facing you. Write each player’s current role at the top and use the round log below to track night choices and votes.
 
-Looking for words to read aloud? Open our [Werewolf moderator script](/en/blog/werewolf-moderator-script/) as well. This PDF is a blank tracking sheet; the script and its house rules are explained in that separate guide.
+Need the words to read aloud? Open the [Werewolf moderator script](/en/blog/werewolf-moderator-script/) alongside the sheet. Read the lines marked **Say** to the group. Follow the **Do** instructions silently.
 
 ## Set up the sheet before dealing roles
 
-Print the PDF in portrait orientation and fill it in with a pencil. There are twelve player rows and four round rows. Those are writing spaces, not a recommended setup or a player limit. Print another sheet if you need more room.
+Print the PDF in portrait orientation and fill it in with a pencil. Each sheet has room for twelve names and four entries in the round log. Print another copy if you need more space.
 
 Number seats around the table and write down names. If two players share a name, add an initial or use the seat number to avoid recording a choice against the wrong person. Fill in roles only when your rules allow you to know them, and update the “Current role” column if a power changes an identity.
 
@@ -22,17 +22,22 @@ At the top, record the edition or variant you are using. Before starting, check 
 
 ## Separate a choice from its outcome
 
-Give each event a label, such as “night 2” or “day 2 vote”. Record the choice in one column and the resolved outcome in the other. Use another sheet when several actions need separate rows.
+Give each event a label, such as “night 2” or “day 2 vote”. Record the choice in one column and the resolved outcome in the other. Use a separate row for each action.
 
-For example, the Werewolves choose Alex at night. You write “target: Alex”. If a protection allowed by your rules prevents the elimination, the outcome differs from the original target. Crossing Alex off immediately would confuse an intended action with an actual elimination.
+Suppose the Werewolves choose Alex at night. Write “Alex” under *Choices / targets* and leave the outcome blank until you resolve the other actions. If another player protects Alex under your rules and the attack fails, enter “Alex saved” and keep Alex in the game.
 
-Keep your [night-call order](/en/blog/werewolf-night-role-order/) beside the sheet. A list of names helps you remember what happened; it does not replace resolving each power in the right sequence.
+Keep your [night-call order](/en/blog/werewolf-night-role-order/) beside the sheet so you can check whose turn comes next.
 
-## Count votes without showing your notes
+## Sample round with a tied vote
 
-Keep the sheet facing you while checking who is still playing. Run the vote using your agreed procedure, count the choices, then record the outcome and any elimination. If you need to count again, use the visible votes or your edition’s procedure, rather than your memory of who “looked suspicious”.
+Six players vote on day one. Mia and Noah get three votes each. Under the [voting rules in our script](/en/blog/werewolf-moderator-script/#voting-announce-the-choice-and-count-clearly), everyone votes again and only the tied players can receive votes.
 
-A sheet in the middle of the table can reveal teams even if you never read it aloud. Keep your movements neutral too. Suddenly turning a page towards a player after an accusation might be interpreted as a clue.
+1. **Write** “Day 1” under *Round*, “Mia 3, Noah 3” under *Choices / targets* and “Tie, vote again” under *Resolved outcome / vote*. Both players stay in.
+2. **Say** “Mia and Noah have three votes each. Everyone votes again. Choose Mia or Noah, and remember you can’t vote for yourself. Keep pointing until I finish counting.”
+3. **Use a fresh row** for the second count so you can still check the first one. This time, write “Day 1 revote”, “Mia 4, Noah 2” and “Mia out”. Mark Mia out beside her name.
+4. **Say** “Mia, you received four votes. Please reveal your role.” Keep the sheet hidden so the group sees only the role Mia reveals.
+
+If the second vote also ends 3–3, write “No elimination” and leave both players in. A group coming from Mafia may use a different [rule for breaking ties](/en/blog/mafia-werewolf-voting-rules-ties/). Agree on it before dealing so you know what belongs in that last column.
 
 ## Start the next game with a clean record
 
