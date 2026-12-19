@@ -2,29 +2,29 @@
 translationKey: roles
 locale: en
 slug: werewolf-roles-explained
-title: "Werewolf Roles Explained: Villager, Seer, Witch and More"
-description: "A quick guide to seven common Werewolf roles, their abilities and the rules to check, with practical advice on which characters to introduce to beginners."
+title: "7 Werewolf Roles Explained for Your First Game"
+description: "Check when each Werewolf character acts and what their power does. Use the seven-role chart and see what happens if the Witch saves the Hunter."
 category: Roles & strategy
 image: /assets/roles/seer.png
 published: "2026-09-15"
 ---
-**Villagers, Werewolves and the Seer form a simple starting set of Werewolf roles.** Other familiar characters include the Witch, Hunter, Cupid and Little Girl. A role tells you your objective and any special action; it does not necessarily tell you who everyone else is.
-
-The roles below appear on the Werewolf Undercover site. This guide describes common Werewolf conventions, not a complete specification of every app setting. Abilities, timing, and win conditions vary by version; always read the role instructions in your game.
+**The Werewolves pick a victim at night, the Seer checks a player, and the village votes during the day.** If you’ve just drawn a card, find your role below before everyone closes their eyes.
 
 ## Seven common Werewolf roles at a glance
 
-- **Villager:** uses discussion and the daytime vote; normally has no night action.
-- **Werewolf:** works with the wolf team to choose a night victim and hide during discussion.
-- **Seer:** checks a player at night; the rules determine whether the result reveals a role or an alignment.
-- **Witch:** has limited powers to save or eliminate a player; check uses and timing.
-- **Hunter:** can take another player with them when eliminated, according to the edition's rules.
-- **Cupid:** links two lovers; their shared fate can also affect their winning objective.
-- **Little Girl:** may secretly observe the wolves during an authorised phase, with a risk of discovery.
+This chart uses the [English rules for *The Pact*, pages 8–10](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_EN_Rules.pdf#page=8). If you’re playing Werewolf Undercover, follow the role instructions and narration in the app.
 
-These are seven common characters, not a universal list for every Werewolf game. [Andrew Plotkin's rules](https://eblong.com/zarf/werewolf.html) use the Villager, Werewolf and Seer as the basic set; the [Le Pacte rulebook, in French](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf) describes the additional characters and their particular rules. Read on for how to play each role.
+| Role | When to act | What you do |
+| --- | --- | --- |
+| **Villager** | By day | Question other players and vote. You have no night action. |
+| **Werewolf** | Each night | Agree with the other wolves on a victim. |
+| **Seer** | Each night | Choose a player and see their role card in private. |
+| **Witch** | After the wolves choose | Heal the victim, poison a player, or do both. Each potion works once. |
+| **Hunter** | When killed by wolves or voted out | Choose another player to take out with you. |
+| **Cupid** | First night only | Link two players. If one dies, the other dies too. |
+| **Little Girl** | While the wolves are awake | Peek discreetly. If the wolves catch you, you become their victim instead. |
 
-Before the first night, check three things privately: **Whose side am I on? When do I act? What information am I allowed to receive?** For example, a Seer who learns that someone is not a wolf has not necessarily learned their exact character. Keeping those two claims separate makes the next discussion clearer.
+Hosting tonight? The [night order guide](/en/blog/werewolf-night-role-order/) shows which calls to repeat after the first night.
 
 ## Villager: turn conversation into evidence
 
@@ -46,21 +46,26 @@ If your game includes the Guard, a wolf attack can run into protection. Our [gui
 
 ## Seer: information with a risk
 
-In many versions, the Seer checks a player at night to learn information about their identity or alignment. The exact information depends on the rules. Use what you learn to guide your questions, but consider the risk of becoming a target if you reveal your role.
+If you’re used to playing [Mafia](/en/blog/mafia-vs-werewolf/) with a Detective, ask the host before dealing, “Will the Seer see a player’s card or just find out whether they’re a wolf?”
 
-Knowing one player’s alignment does not solve the whole game. Watch how others react to that player and distinguish confirmed information from your own guesses.
+Suppose you check Sam, who is the Witch. In *The Pact*, the moderator shows you Sam’s Witch card. Some groups use the yes-or-no check from [Andrew Plotkin’s rules](https://eblong.com/zarf/werewolf.html). If your group uses that check with several village roles in play, you learn only that Sam isn’t a wolf.
+
+You can use a result without announcing your role. If the group turns on Sam, ask the accuser which vote made them suspicious. That gives Sam a chance to answer before you decide whether to reveal what you know.
 
 For choosing a useful check and deciding when to share your findings, see our [Seer strategy guide](/en/blog/werewolf-seer-role-strategy/), including an example across two nights.
 
 ## Witch and Hunter: know the timing
 
-The Witch commonly has limited-use powers to save a player or eliminate one. Check how many uses you have, whether self-saving is allowed, and when you must decide. Those details can change the outcome of a night.
+**The Witch can heal the wolves’ target and can poison a player of their choice.** In *The Pact*, each potion can be used once per game. You may save yourself or use both potions on the same night. Check your edition before relying on either option.
 
-To weigh healing against poison, read our [Witch potion guide](/en/blog/werewolf-witch-role-potions/), with rule differences and a worked example of choosing the wrong target.
+Suppose the wolves target Jordan, the Hunter. The moderator shows the Witch who was attacked. What happens next depends on the Witch’s choice.
 
-The Hunter commonly eliminates another player when they die, subject to the version’s rules. Think about your strongest evidence before that moment arrives. A dramatic accusation is not necessarily a reliable clue.
+- **The Witch heals Jordan.** Jordan survives the attack and gets no shot. The healing potion is spent.
+- **The Witch keeps the potion.** If the attack kills Jordan, the Hunter immediately chooses another player to eliminate.
 
-Our [Hunter role guide](/en/blog/werewolf-hunter-role/) explains when the ability activates, how to prepare a target, and how the wrong shot changes the balance of the game.
+As moderator, wait for the Witch’s decision before calling on the Hunter. As the Witch, remember that learning the target’s name doesn’t tell you their role.
+
+Read the [Witch potion guide](/en/blog/werewolf-witch-role-potions/) for help deciding when to heal. If you drew the Hunter, [plan your shot](/en/blog/werewolf-hunter-role/) while you can still ask questions.
 
 ## Cupid and Little Girl: introduce them later
 
@@ -68,16 +73,18 @@ Cupid commonly links two lovers whose fates are connected. Depending on their te
 
 For choosing the pair and understanding their objective, read our [Cupid and lovers guide](/en/blog/werewolf-cupid-lovers/), including an example of defending a partner during discussion.
 
-The Little Girl commonly gathers information by secretly watching during the wolves’ phase, at a risk. Follow your edition’s exact instructions for this unusual role rather than improvising.
+The Little Girl has to weigh a glimpse of the wolves against the risk of getting caught. Agree on the exact moment when peeking is allowed before play begins.
 
 Our [Little Girl guide](/en/blog/werewolf-little-girl-role/) explains how to separate a clear observation from a suspicion, with an example of the discussion after night.
 
 ## Which roles should beginners use?
 
-Start with the core teams and a small number of special roles. Add complexity after players understand a full night-and-day cycle. Avoid combining several unfamiliar powers in a first round: it becomes harder to tell whether an unexpected result is a clue or a misunderstood rule.
+Start with Villagers, Werewolves and a Seer. Once everyone has played through a night and a vote, add the Witch if your group wants a chance to change the night’s outcome. If you’d prefer to keep the night short, try the Hunter instead and explain the shot before dealing.
 
 Review the [basic rules](/en/blog/how-to-play-werewolf/) with your group, then use the [card-free setup guide](/en/blog/werewolf-game-without-cards/) to get everyone seated and ready.
 
 For counting players, allowing for a moderator and choosing powers, read our [Werewolf group setup guide](/en/blog/werewolf-group-role-setup/), including an example for ten people.
 
 For a later game with a character who can change teams, read our [Wild Child and role model guide](/en/blog/werewolf-wild-child-role-model/). It uses the Pact rules as its reference and includes an example of handling the transition during discussion.
+
+Want everyone at the table to play? [Werewolf Undercover can narrate your game](/en/blog/werewolf-narrator-app/). Download it on the [App Store](https://apps.apple.com/app/id6740009341) or [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover).
