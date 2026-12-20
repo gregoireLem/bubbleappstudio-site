@@ -2,55 +2,54 @@
 translationKey: cupid-lovers
 locale: de
 slug: werwolf-amor-verliebte
-title: "Amor bei Werwolf: So spielen die Verliebten"
-description: "Verstehe Amors Wahl, das gemeinsame Schicksal der Verliebten und das Siegziel eines gemischten Paars. Mit einem Beispiel und wichtigen Regelfragen."
+title: "Was macht Amor bei Werwolf? Die Regeln für Verliebte"
+description: "Darf Amor sich selbst wählen? Wer scheidet mit wem aus? So läuft die erste Nacht ab und so gewinnt ein Paar aus Werwolf und Dorfbewohnerin."
 category: Rollen und Strategie
 image: /assets/roles/cupid.png
 published: "2026-11-12"
 ---
-**Amor wählt zwei Verliebte aus; ihre Verbindung kommt zur jeweiligen Rolle hinzu.** Entscheidend ist, dass aus einem Ausscheiden zwei werden können. Je nach Teamzugehörigkeit kann sich auch das Siegziel des Paars ändern. Verstehe deshalb vor der Abstimmung sowohl deine Figur als auch eure Verbindung.
+**Amor bestimmt in der ersten Nacht, welche zwei Personen sich verlieben. Als Amor darfst du dich selbst und eine andere Person wählen.** Die Verliebten dürfen nie gegeneinander stimmen. Scheidet eine der beiden Personen aus, scheidet die andere sofort mit aus.
 
-Als Regelbeispiel dient hier **Le Pacte, eine Ausgabe von Die Werwölfe von Düsterwald**. Für andere Ausgaben oder eine Partie in Werwolf Undercover gelten die jeweiligen Anweisungen. Unser [Rollenüberblick](/de/blog/werwolf-rollen/) erklärt die weiteren Figuren.
+Wir spielen in diesem Beispiel nach den [deutschen Regeln für *Die Werwölfe von Düsterwald*, Seite 6](https://asmodee-resources.azureedge.net/media/germanyprod/Regeln/Werw%C3%B6lfe_REGEL_DE.pdf#page=6). Spielt ihr mit der App, folgt den Hinweisen für eure Partie. Unser [Rollenüberblick](/de/blog/werwolf-rollen/) erklärt die übrigen Figuren.
 
 ## Was macht Amor in der ersten Nacht?
 
-Laut dem [offiziellen französischen Le-Pacte-Regelheft, Seite 9](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf) bestimmt Amor zu Beginn zwei Spieler und darf sich selbst auswählen. Die Wahl wird nicht jede Nacht erneuert. Scheidet eine verliebte Person aus, stirbt die andere sofort mit; niemand darf dem eigenen Partner schaden, auch nicht zum Schein.
+Die Spielleitung ruft erst Amor und dann die Verliebten auf. So läuft die [Vorbereitungsphase auf Seite 12](https://asmodee-resources.azureedge.net/media/germanyprod/Regeln/Werw%C3%B6lfe_REGEL_DE.pdf#page=12) ab.
 
-Die Spielleitung sollte die Verbindung vor der Wahl allen erklären. Noch vor der Rollenverteilung hilft eine Verständnisfrage: „Was passiert mit dir, wenn dein Partner ausscheidet?“ Niemand sollte diese Folge erst bei einer entscheidenden Abstimmung entdecken.
+1. **Amor öffnet die Augen** und zeigt lautlos auf die beiden Personen, die ein Paar bilden sollen.
+2. **Die Spielleitung geht einmal um den Tisch** und tippt den beiden auf die Schulter. Danach schließt Amor die Augen.
+3. **Die Verliebten öffnen auf den nächsten Aufruf hin die Augen.** Sie sehen einander, zeigen sich aber keine Karten. Dann schließen sie die Augen wieder.
 
-## Wer gewinnt mit wem?
-
-[Asmodees französische Vorstellung von Amor](https://www.asmodee.fr/les-roles-des-loups-garous-de-thiercelieux-que-vous-allez-adorer/) beschreibt den Fall **Dorfbewohner und Werwolf als Paar**: Für einen gemeinsamen Sieg müssen sie alle anderen Spieler ausschalten. Die Verbindung ist also mehr als eine Absprache, sich im Gespräch zu unterstützen.
-
-Unterscheide drei Informationen:
-
-- **Deine Rolle:** welche Aktionen du ausführen kannst.
-- **Dein Partner:** wessen Überleben mit deinem verbunden ist.
-- **Euer Ziel:** welche Siegbedingung für das Paar in eurer Version gilt.
-
-Den Partner zu erkennen, erlaubt für sich genommen noch keinen Blick auf dessen Karte oder geheimen Bildschirm. Prüft, welche Informationen ihr erfahren und weitergeben dürft. Ändert eine Fähigkeit im Spiel die Teamzugehörigkeit, klärt auch die Folgen für das Siegziel.
+Hast du dich selbst gewählt, öffnest du die Augen beim Aufruf der Verliebten also ein zweites Mal. In den folgenden Nächten bleibt das Paar zusammen. Amor wählt kein neues Paar.
 
 ## Wie wählt Amor die Verliebten aus?
 
-Amor kennt nicht automatisch die Identitäten aller Spieler. Plane deine Wahl deshalb nicht so, als wüsstest du bereits, wer ein Werwolf ist. Überlege stattdessen, welche Situation du selbst spielen möchtest.
+Du kennst die Karten der anderen bei der Wahl noch nicht. Überlege dir deshalb zuerst, ob du selbst jemanden schützen oder lieber beobachten möchtest, wie zwei andere füreinander einstehen.
 
-Wählst du dich selbst, erlebst du die Verbindung und das gemeinsame Risiko direkt. Wählst du zwei andere Personen, kannst du ihr Verhalten anschließend beobachten. Keine Wahl garantiert den Sieg: Auch eine unauffällige Person kann zum Ziel werden, und gute Redner können eine Abstimmung falsch einschätzen.
+**Wann scheidet Amor mit aus?** Stell dir vor, das Dorf wählt am nächsten Tag Noah aus dem Spiel.
 
-Lasst die Wahl innerhalb der Spielgeschichte. Ihr müsst niemanden nach echten Beziehungen zusammenbringen oder eine romantische Szene vorspielen lassen.
+- **Du hast Mia und Noah gewählt.** Mia scheidet mit Noah aus. Du selbst bleibst als Amor im Spiel.
+- **Du hast dich und Noah gewählt.** Jetzt scheidest du mit Noah aus. Mia bleibt im Spiel.
+
+**Was passiert, wenn Amor zuerst ausscheidet?** Hast du Mia und Noah verkuppelt, bleiben die beiden auch nach deinem Ausscheiden verliebt.
+
+## Wer gewinnt mit wem?
+
+Gehören beide Verliebten zum Dorf, gewinnen sie mit dem Dorf. Zwei verliebte Werwölfe spielen weiter für die Wölfe. **Ein Paar aus einem Werwolf und einer Person aus dem Dorf gewinnt nur, wenn die beiden als Letzte übrig bleiben.** Das steht in den [Siegbedingungen auf Seite 18](https://asmodee-resources.azureedge.net/media/germanyprod/Regeln/Werw%C3%B6lfe_REGEL_DE.pdf#page=18).
+
+Angenommen, nur noch Lea als Amor, Mia als Dorfbewohnerin und Noah als Werwolf sitzen am Tisch. Lea hat Mia und Noah verkuppelt. Stimmen Mia und Noah beide gegen Lea, scheidet Lea aus und das Paar gewinnt. Lea hat die beiden zwar zusammengebracht, gewinnt aber nicht mit ihnen.
 
 ## Ein Beispiel für eine hilfreiche Verteidigung
 
-Stell dir vor, Mia und Noah sind verliebt. Für dieses Beispiel ist Mia Dorfbewohnerin und Noah Werwolf. Diese erklärende Perspektive bedeutet nicht, dass die Spielenden sämtliche Identitäten gesehen haben.
+Eine Runde zuvor verdächtigt das Dorf Noah, weil er bei der letzten Abstimmung gezögert hat. Mia weiß seit der ersten Nacht, dass Noah ihr Partner ist. Seine Karte hat sie beim Aufwachen aber nicht gesehen.
 
-In der Diskussion wird Noah nur deshalb beschuldigt, weil er vor der Abstimmung gezögert hat. Mia kann fragen: „Welche von Noahs Stimmen passt für dich nicht zu seiner Erklärung?“ Damit lenkt sie das Gespräch auf einen konkreten Punkt. „Noah kann kein Werwolf sein“ wäre eine andere Behauptung, die durch ihre Verbindung nicht bewiesen ist.
-
-Das Paar muss sein gemeinsames Überleben im Blick behalten. Den Partner zu opfern, um unabhängig zu wirken, ist nach der oben beschriebenen Regel keine zulässige Taktik. Unser [Leitfaden für Dorfbewohner](/de/blog/werwolf-dorfbewohner-strategie/) zeigt, wie ihr argumentiert, ohne Vermutungen zu Gewissheiten zu erklären.
+Mia gibt Noah die Chance, seine Entscheidung zu erklären. „Noah, du hast erst Lea verdächtigt und dann für Ben gestimmt. Was hat dich umgestimmt?“ So lenkt Mia das Gespräch auf die Abstimmung, ohne für Noahs Rolle zu bürgen. Selbst als Bluff darf sie nicht gegen ihn stimmen. Weitere Fragen für die Diskussion findest du im [Leitfaden für Dorfbewohner](/de/blog/werwolf-dorfbewohner-strategie/).
 
 ## Was muss die Spielleitung vorbereiten?
 
-Die [Übersicht in Le Pacte auf Seite 24](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf) führt Amors Aufruf und das Kennenlernen der Verliebten in der ersten Nacht getrennt auf. Notiere das Paar auf deinem privaten Blatt und bereite die Abfolge vor. Unser [Leitfaden zur Nachtreihenfolge](/de/blog/werwolf-reihenfolge-nacht/) trennt einmalige Aufrufe von wiederkehrenden Aktionen.
+Notiere die Namen der Verliebten nebeneinander auf deinem [Spielleiterbogen](/de/blog/werwolf-spielleiter-vorlage-drucken/). Markiere in deiner [Nachtreihenfolge](/de/blog/werwolf-reihenfolge-nacht/) die Aufrufe für Amor und das Paar als einmalig.
 
-Prüfe beim Ausscheiden eines Spielers zuerst die Verbindung, bevor du das Weiterspielen oder einen Sieg verkündest. Hat eine verliebte Person eine Fähigkeit, die beim Tod ausgelöst wird, etwa der [Jäger](/de/blog/werwolf-jaeger-rolle/), schlage das Zusammenspiel in eurer Ausgabe nach. Erfinde keine Ausnahme, nachdem das Ziel feststeht.
+Wird eine der beiden Personen eliminiert, streiche beide Namen, bevor du den Sieg verkündest oder die nächste Nacht einläutest. Legt vor dem Spiel fest, wie ihr weitere Fähigkeiten beim Ausscheiden behandelt, etwa den Schuss des [Jägers](/de/blog/werwolf-jaeger-rolle/).
 
 ## Mit der Erzählfunktion der App spielen
 
