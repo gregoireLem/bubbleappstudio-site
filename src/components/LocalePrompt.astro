@@ -2,9 +2,8 @@
 import {
   getLocalizedPath,
   localeMeta,
-  locales,
-  defaultLocale,
-  type Locale
+  homeLocales,
+  defaultLocale
 } from "../i18n/site";
 
 type PromptCopy = {
@@ -15,8 +14,7 @@ type PromptCopy = {
 };
 
 const { copy } = Astro.props as { copy: PromptCopy };
-const supportedLocales = locales.filter((locale) => locale !== defaultLocale);
-const localeTargets = supportedLocales.map((locale) => ({
+const localeTargets = homeLocales.map((locale) => ({
   locale,
   href: getLocalizedPath(locale, "/"),
   name: localeMeta[locale].name
@@ -81,9 +79,11 @@ const localeTargets = supportedLocales.map((locale) => ({
       ? navigator.languages
       : [navigator.language];
 
-    const matchedTarget = localeTargets.find((target) =>
-      browserLanguages.some((language) => language.toLowerCase().startsWith(target.locale))
-    );
+    const matchedTarget = browserLanguages
+      .map((language) => localeTargets.find((target) =>
+        language.toLowerCase().split("-")[0] === target.locale
+      ))
+      .find(Boolean);
 
     if (!matchedTarget || matchedTarget.locale === defaultLocale) {
       return;
@@ -93,7 +93,15 @@ const localeTargets = supportedLocales.map((locale) => ({
       return;
     }
 
-    promptText.textContent = `${messagePrefix} ${matchedTarget.name}.`;
+    if (matchedTarget.locale === "ja") {
+      prompt.lang = "ja";
+      prompt.setAttribute("aria-label", "言語の選択");
+      promptText.textContent = "日本語のページがあります。";
+      promptLink.textContent = "日本語で見る";
+      dismissButton.setAttribute("aria-label", "閉じる");
+    } else {
+      promptText.textContent = `${messagePrefix} ${matchedTarget.name}.`;
+    }
     promptLink.href = matchedTarget.href;
     promptLink.addEventListener("click", () => {
       window.localStorage.setItem(preferenceKey, matchedTarget.locale);

@@ -1,9 +1,9 @@
 ---
 import HomePage from "../../components/HomePage.astro";
-import { defaultLocale, locales } from "../../i18n/site";
+import { defaultLocale, homeLocales } from "../../i18n/site";
 
 export function getStaticPaths() {
-  return locales
+  return homeLocales
     .filter((locale) => locale !== defaultLocale)
     .map((locale) => ({ params: { locale }, props: { locale } }));
 }

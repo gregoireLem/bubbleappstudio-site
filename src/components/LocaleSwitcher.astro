@@ -1,8 +1,10 @@
 ---
 import {
   getLocalizedPath,
+  homeLocales,
   localeMeta,
   locales,
+  type HomeLocale,
   type Locale
 } from "../i18n/site";
 
@@ -12,20 +14,21 @@ const {
   label = "Choose language",
   paths
 } = Astro.props as {
-  currentLocale: Locale;
+  currentLocale: HomeLocale;
   path?: string;
   label?: string;
   paths?: Record<Locale, string>;
 };
+const supported = !paths && path === "/" ? homeLocales : locales;
 ---
 
 <nav class="locale-switcher" aria-label={label}>
-  {locales.map((locale) => {
+  {supported.map((locale) => {
     const isCurrent = locale === currentLocale;
 
     return (
       <a
-        href={paths?.[locale] ?? getLocalizedPath(locale, path)}
+        href={paths && locale !== "ja" ? paths[locale] : getLocalizedPath(locale, path)}
         hreflang={localeMeta[locale].hrefLang}
         lang={localeMeta[locale].lang}
         title={localeMeta[locale].name}

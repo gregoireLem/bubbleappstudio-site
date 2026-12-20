@@ -120,6 +120,29 @@
           "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/81/62/c0/8162c068-145a-c66a-6170-a681765a1fdd/LOUP_GAROU__U0028SCRNSHT_STUDIO_U0029_IPHONE_6.5__U2014_12.jpg/750x1624bb.jpg"
         }
       ]
+    },
+    "ja": {
+      "country": "jp",
+      "retrievedAt": "2026-12-20",
+      "version": "2.75",
+      "screenshots": [
+        {
+          "file": "ja/01.jpg",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/03/d6/96/03d69617-1029-6051-8ddc-6cdb37a4259a/LOUP_GAROU__U0028SCRNSHT_STUDIO_U0029_IPHONE_6.5__U2014_4.png/750x1624bb.jpg"
+        },
+        {
+          "file": "ja/02.jpg",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/02/d6/c2/02d6c256-01f3-bb03-4f3e-c8057b25b8e2/LOUP_GAROU__U0028SCRNSHT_STUDIO_U0029_IPHONE_6.5__U2014_3.png/750x1624bb.jpg"
+        },
+        {
+          "file": "ja/03.jpg",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8b/7b/66/8b7b663e-0933-c675-bc84-5c931b478293/LOUP_GAROU__U0028SCRNSHT_STUDIO_U0029_IPHONE_6.5__U2014_5.png/750x1624bb.jpg"
+        },
+        {
+          "file": "ja/04.jpg",
+          "source": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9c/6e/b0/9c6eb038-288b-b8e1-e913-4012d65a4ab8/LOUP_GAROU__U0028SCRNSHT_STUDIO_U0029_IPHONE_6.5__U2014_6.png/750x1624bb.jpg"
+        }
+      ]
     }
   }
 }

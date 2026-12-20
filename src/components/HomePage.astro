@@ -14,14 +14,15 @@ import {
   getLocalizedPath,
   homePageContent,
   localeMeta,
-  type Locale
+  type HomeLocale
 } from "../i18n/site";
 
-const { locale } = Astro.props as { locale: Locale };
+const { locale } = Astro.props as { locale: HomeLocale };
 const content = homePageContent[locale];
 const meta = localeMeta[locale];
-const localizedPosts = postsFor(locale);
-const featuredPosts = featuredBlog[locale].map(key => {
+const legalLocale = locale === "ja" ? "en" : locale;
+const localizedPosts = locale === "ja" ? [] : postsFor(locale);
+const featuredPosts = locale === "ja" ? [] : featuredBlog[locale].map(key => {
   const post = localizedPosts.find(post => post.frontmatter.translationKey === key);
   if (!post) throw new Error(`Missing featured blog post: ${locale}/${key}`);
   return post;
@@ -30,7 +31,7 @@ const screenshots = await getAppStoreScreenshots(locale);
 const schemaData = {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  name: "Loup-garou Undercover",
+  name: locale === "ja" ? "人狼 - game" : "Loup-garou Undercover",
   applicationCategory: "Game",
   operatingSystem: "iOS, Android",
   description: content.metaDescription,
@@ -43,7 +44,7 @@ const schemaData = {
   offers: {
     "@type": "Offer",
     price: "0",
-    priceCurrency: "EUR"
+    priceCurrency: locale === "ja" ? "JPY" : "EUR"
   },
   publisher: {
     "@type": "Organization",
@@ -75,8 +76,8 @@ const schemaData = {
       />
     )}
     <div class="absolute inset-x-0 top-0 z-20">
-      <div class="container-base flex items-center justify-end gap-5 pt-6 sm:pt-8">
-        <a href={blogPaths[locale]} class="text-sm font-semibold hover:text-[var(--accent-yellow)]">Blog</a>
+      <div class="container-base home-nav flex items-center justify-end gap-5 pt-6 sm:pt-8">
+        <a href={locale === "ja" ? "#roles" : blogPaths[locale]} class="shrink-0 text-sm font-semibold hover:text-[var(--accent-yellow)]">{locale === "ja" ? "役職" : "Blog"}</a>
         <LocaleSwitcher currentLocale={locale} path="/" label={content.localeSwitcherLabel} />
       </div>
     </div>
@@ -86,19 +87,58 @@ const schemaData = {
       screenshots={screenshots}
       screenshotCopy={screenshotCopy[locale]}
     />
-    <section class="container-base blog-home-section" aria-labelledby="blog-heading">
-      <div class="blog-home-heading">
-        <div><p class="blog-eyebrow">{blogCopy[locale].label}</p><h2 id="blog-heading">{blogCopy[locale].title}</h2></div>
-        <a href={blogPaths[locale]}>{blogCopy[locale].all} <span aria-hidden="true">↗</span></a>
-      </div>
-      <BlogCards posts={featuredPosts} locale={locale} />
-    </section>
+    {locale === "ja" ? (
+      <section id="roles" class="container-base blog-home-section" aria-labelledby="roles-heading">
+        <div class="blog-home-heading">
+          <div><p class="blog-eyebrow">初めての人狼ゲーム</p><h2 id="roles-heading">基本の3役と立ち回り</h2></div>
+          <a href="/en/blog/werewolf-roles-explained/" hreflang="en">7つの役職の解説（英語）<span aria-hidden="true">↗</span></a>
+        </div>
+        <dl class="blog-grid">
+          {[
+            ["人狼", "夜は声を出さずに襲う相手を選び、昼は村人に紛れます。仲間が疑われたら、すぐにかばう前に「どの発言が気になった？」と聞いてみましょう。"],
+            ["村人", "夜に使える能力はありません。昼の会話が手がかりです。「誰が最初にユウを疑ったか」と「誰が後から同意したか」を覚えておきましょう。"],
+            ["占い師", "毎晩、1人の役職をこっそり確認できます。たとえば、村人だと分かったユウに票が集まりそうなとき、占い結果を明かすかどうかが腕の見せどころです。"]
+          ].map(([name, tip]) => (
+            <div class="rounded-3xl border border-white/10 bg-white/5 p-6">
+              <dt class="font-accent text-xl text-[var(--accent-yellow)]">{name}</dt>
+              <dd class="mt-3 leading-loose text-slate-200">{tip}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ) : (
+      <section class="container-base blog-home-section" aria-labelledby="blog-heading">
+        <div class="blog-home-heading">
+          <div><p class="blog-eyebrow">{blogCopy[locale].label}</p><h2 id="blog-heading">{blogCopy[locale].title}</h2></div>
+          <a href={blogPaths[locale]}>{blogCopy[locale].all} <span aria-hidden="true">↗</span></a>
+        </div>
+        <BlogCards posts={featuredPosts} locale={locale} />
+      </section>
+    )}
   </main>
   <footer class="blog-footer container-base">
     <p>{content.footerCopy}</p>
     <nav aria-label={content.termsLabel}>
-      <a href={getLocalizedPath(locale, "/terms")}>{content.termsLabel}</a>
-      <a href={getLocalizedPath(locale, "/privacy")}>{content.privacyLabel}</a>
+      <a href={getLocalizedPath(legalLocale, "/terms")}>{content.termsLabel}</a>
+      <a href={getLocalizedPath(legalLocale, "/privacy")}>{content.privacyLabel}</a>
     </nav>
   </footer>
 </BaseLayout>
+
+<style>
+  :global(html[lang="ja"] .btn-primary),
+  :global(#locale-prompt[lang="ja"] .locale-prompt-link) {
+    color: #141d20;
+    font-family: var(--font-body);
+    letter-spacing: 0.06em;
+    font-weight: 700;
+  }
+  @media (max-width: 390px) {
+    .home-nav { gap: 0.6rem; padding-inline: 0.75rem; }
+    .home-nav :global(.locale-chip) { min-width: 2.25rem; padding-inline: 0.5rem; }
+  }
+  @media (max-width: 359px) {
+    :global(html[lang="ja"] .hero-downloads .store-badge-title) { font-size: 0.75rem; }
+    :global(html[lang="ja"] .hero-downloads .store-badge) { gap: 0.35rem; padding-inline: 0.4rem; }
+  }
+</style>

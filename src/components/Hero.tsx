@@ -275,7 +275,7 @@ export default function Hero({ content, screenshots, screenshotCopy }: HeroProps
                   <div key={role.name} className="carousel-card">
                     <img
                       src={role.image}
-                      alt={`${role.name} role art`}
+                      alt=""
                       className="h-36 w-full rounded-2xl object-cover"
                       loading="lazy"
                     />

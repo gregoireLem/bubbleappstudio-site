@@ -2,6 +2,9 @@ export const siteUrl = "https://www.bubbleappstudio.xyz";
 
 export const locales = ["fr", "en", "es", "de"] as const;
 export type Locale = (typeof locales)[number];
+// Only the app homepage has a Japanese version.
+export const homeLocales = [...locales, "ja"] as const;
+export type HomeLocale = (typeof homeLocales)[number];
 
 export const defaultLocale: Locale = "fr";
 
@@ -59,7 +62,7 @@ export type LegalPageContent = {
 };
 
 export const localeMeta: Record<
-  Locale,
+  HomeLocale,
   { lang: string; ogLocale: string; hrefLang: string; label: string; name: string }
 > = {
   fr: {
@@ -89,6 +92,13 @@ export const localeMeta: Record<
     hrefLang: "de",
     label: "DE",
     name: "Deutsch"
+  },
+  ja: {
+    lang: "ja",
+    ogLocale: "ja_JP",
+    hrefLang: "ja",
+    label: "日本語",
+    name: "日本語"
   }
 };
 
@@ -98,8 +108,11 @@ function normalizePath(path: string) {
   return withLeadingSlash.replace(/\/+$/, "");
 }
 
-export function getLocalizedPath(locale: Locale, path = "/") {
+export function getLocalizedPath(locale: HomeLocale, path = "/") {
   const normalizedPath = normalizePath(path);
+  if (locale === "ja" && normalizedPath !== "/") {
+    throw new Error(`No Japanese translation for ${path}`);
+  }
   if (locale === defaultLocale) {
     return normalizedPath === "/" ? "/" : `${normalizedPath}/`;
   }
@@ -112,7 +125,8 @@ export function getLocalizedPath(locale: Locale, path = "/") {
 }
 
 export function buildAlternateLinks(path = "/"): AlternateLink[] {
-  const alternates = locales.map((locale) => ({
+  const supported = path === "/" ? homeLocales : locales;
+  const alternates: AlternateLink[] = supported.map((locale) => ({
     hrefLang: localeMeta[locale].hrefLang,
     href: new URL(getLocalizedPath(locale, path), siteUrl).toString(),
     locale: localeMeta[locale].ogLocale
@@ -165,7 +179,51 @@ const sharedRoles = {
   ]
 } satisfies Record<Locale, HomePageContent["roles"]>;
 
-export const homePageContent: Record<Locale, HomePageContent> = {
+export const homePageContent: Record<HomeLocale, HomePageContent> = {
+  ja: {
+    metaTitle: "スマホ1台で遊べる人狼ゲームアプリ｜日本語の音声で進行・GM不要",
+    metaDescription:
+      "友だちと集まって、スマホ1台で対面の人狼ゲーム。アプリが日本語の音声で進行するので、司会役もカードも不要です。役職の確認から夜の行動、昼の話し合いと投票まで、初めての人向けに遊び方を紹介します。",
+    keywords: "人狼ゲーム,人狼アプリ,スマホ1台,対面,GM不要,人狼の役職,遊び方",
+    skipLinkLabel: "本文へ移動",
+    localeSwitcherLabel: "言語を選択",
+    titleLine1: "スマホ1台で",
+    titleLine2: "人狼ゲーム",
+    iconAlt: "人狼ゲームのアプリアイコン",
+    tagline: "「昨夜、誰を占ったの？」その答え、信じる？",
+    intro:
+      "友だちとテーブルを囲んだら、進行はアプリにおまかせ。日本語の音声が夜と昼の流れを案内するので、ゲームマスター（GM）を決めずに全員で遊べます。",
+    body:
+      "「さっきまでユウを疑っていたのに、どうして投票先を変えたの？」昼の話し合いで困ったら、誰かの意見が変わった理由を聞いてみましょう。",
+    appStoreAriaLabel: "App Storeで人狼ゲームをダウンロード",
+    appStoreCaption: "iPhone・iPad",
+    appStoreTitle: "App Store",
+    playStoreAriaLabel: "Google Playで人狼ゲームをダウンロード",
+    playStoreCaption: "Android",
+    playStoreTitle: "Google Play",
+    stats: [
+      { value: "1台", label: "スマホ" },
+      { value: "不要", label: "カード" },
+      { value: "日本語", label: "音声ガイド" }
+    ],
+    rolesHeading: "役職一覧",
+    carouselLeftLabel: "前へ",
+    carouselRightLabel: "次へ",
+    contactHeading: "お問い合わせ",
+    contactButton: "メールを送る",
+    footerCopy: "© 2026 Bubble App Studio",
+    termsLabel: "利用規約（英語）",
+    privacyLabel: "プライバシーポリシー（英語）",
+    roles: [
+      { name: "人狼", image: "assets/roles/wolf.png" },
+      { name: "村人", image: "assets/roles/villager.png" },
+      { name: "占い師", image: "assets/roles/seer.png" },
+      { name: "小娘", image: "assets/roles/little_girl.png" },
+      { name: "魔女", image: "assets/roles/witch.png" },
+      { name: "キューピッド", image: "assets/roles/cupid.png" },
+      { name: "ハンター", image: "assets/roles/hunter.png" }
+    ]
+  },
   fr: {
     metaTitle: "Loup-garou Undercover | Jeu de soiree sans cartes",
     metaDescription:

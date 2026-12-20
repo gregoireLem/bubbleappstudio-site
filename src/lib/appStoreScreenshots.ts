@@ -1,6 +1,6 @@
 import { getImage } from "astro:assets";
 import type { ImageMetadata } from "astro";
-import type { Locale } from "../i18n/site";
+import type { HomeLocale } from "../i18n/site";
 
 export type AppStoreScreenshot = {
   src: string;
@@ -11,6 +11,17 @@ export type AppStoreScreenshot = {
 };
 
 export const screenshotCopy = {
+  ja: {
+    heading: "人狼ゲームの遊び方",
+    description: "スマホを回して、自分の役職だけを確認します。夜は目を閉じ、自分の役職が呼ばれたら音声に従って行動します。昼はみんなで話し合い、人狼だと思う人に投票します。",
+    hint: "横にスクロールしてゲーム画面を見る",
+    images: [
+      "スマホを次の人に渡す前に、自分の役職を確認する画面",
+      "夜の始まりを音声で知らせるナレーション画面",
+      "投票する相手を選ぶ画面",
+      "人狼陣営と村人陣営の対決"
+    ]
+  },
   fr: {
     heading: "La partie commence ici",
     description: "Un téléphone au centre de la table. Des rôles secrets. Une voix qui mène le jeu.",
@@ -63,14 +74,14 @@ export const screenshotCopy = {
       "Werwölfe oder Dorfbewohner: Zwei Teams treten gegeneinander an."
     ]
   }
-} satisfies Record<Locale, { heading: string; description: string; hint: string; images: string[] }>;
+} satisfies Record<HomeLocale, { heading: string; description: string; hint: string; images: string[] }>;
 
 const originals = import.meta.glob<{ default: ImageMetadata }>(
   "../assets/app-store/*/*.jpg",
   { eager: true }
 );
 
-export async function getAppStoreScreenshots(locale: Locale): Promise<AppStoreScreenshot[]> {
+export async function getAppStoreScreenshots(locale: HomeLocale): Promise<AppStoreScreenshot[]> {
   return Promise.all(screenshotCopy[locale].images.map(async (alt, index) => {
     const file = String(index + 1).padStart(2, "0");
     const source = originals[`../assets/app-store/${locale}/${file}.jpg`].default;
