@@ -2,36 +2,51 @@
 translationKey: thief-two-cards
 locale: de
 slug: werwolf-dieb-zwei-karten
-title: "Der Dieb bei Werwolf: Was passiert mit den zwei Karten?"
-description: "Was darf der Dieb wählen und was gilt bei zwei Werwolfkarten? Bereitet die Karten vor und unterscheidet geheimes Wissen von Behauptungen am Tisch."
+title: "Was macht der Dieb bei Werwolf? Die zwei Karten erklärt"
+description: "Wann muss der Dieb tauschen? Drei Kartenpaare zeigen, wann du Dieb bleiben darfst und wie du noch in derselben Nacht als Seherin oder Werwolf spielst."
 category: Rollen und Strategie
 image: /assets/wolfo.png
 published: "2026-11-19"
 ---
-**Nach der in Le Pacte beschriebenen Dieb-Regel siehst du dir in der ersten Nacht zwei nicht verteilte Karten an und darfst deine Rolle gegen eine davon tauschen. Sind beide Karten Werwölfe, musst du tauschen.** Gemeint ist diese Variante aus der Spielreihe Die Werwölfe von Düsterwald. Andere Spiele mit einer Rolle namens Dieb oder Räuber können andere Regeln haben.
+**Als Dieb schaust du dir in der ersten Nacht die beiden verdeckten Karten in der Tischmitte an. Du darfst deine Karte behalten oder gegen eine der beiden tauschen. Nur wenn dort zwei Werwölfe liegen, musst du einen davon nehmen.**
+
+So spielt ihr den Dieb im Grundspiel *Die Werwölfe von Düsterwald* ([deutsche Spielregel, Seite 9](https://asmodee-resources.azureedge.net/media/germanyprod/Regeln/Werw%C3%B6lfe_REGEL_DE.pdf#page=9)). Deine Wahl gilt bis zum Spielende. In der zweiten Nacht bekommst du keine neue Auswahl.
+
+## Wann muss der Dieb tauschen?
+
+| Karten in der Mitte | Deine Möglichkeiten |
+| --- | --- |
+| Seherin und Dorfbewohner | Du kannst Dieb bleiben oder eine der beiden Rollen übernehmen. |
+| Werwolf und Seherin | Du kannst Dieb bleiben, Werwolf werden oder die Seherin nehmen. |
+| Zwei Werwölfe | Du musst tauschen und spielst ab jetzt als Werwolf. |
+
+**Wie viele Wölfe wachen auf?** Ihr habt zwei Werwolfkarten eingemischt. In der Mitte liegen ein Werwolf und die Seherin. Ein Wolf sitzt also schon im Dorf.
+
+- Nimmst du die Seherin oder bleibst du Dieb, liegt der zweite Wolf weiter in der Mitte. Der erste Wolf wacht allein auf.
+- Nimmst du den Werwolf, wacht ihr zu zweit auf.
 
 ## Warum liegen zwei Karten in der Mitte?
 
-Laut [offiziellem französischem Regelheft, Seite 13](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf#page=13) kommen vor dem Mischen und Verteilen zwei gewöhnliche Dorfbewohnerkarten zur ausgewählten Zusammenstellung hinzu. Die zwei übrigen Karten bilden die geheime Auswahl des Diebs. Das müssen nicht die beiden hinzugefügten Dorfbewohner sein: Durch das Mischen kann eine andere Rolle in der Mitte landen.
+Stellt für eure [Rollenverteilung](/de/blog/werwolf-rollen-gruppengroesse/) zuerst so viele Karten zusammen, wie Personen eine Rolle bekommen. Plant den Dieb mit ein. Die Spielleitung bekommt keine Karte.
 
-Zählt bei eurer [Rollenverteilung](/de/blog/werwolf-rollen-gruppengroesse/) getrennt, wer eine Karte bekommt, wer die Spielleitung übernimmt und welche Karten auf dem Tisch bleiben. Die für diese Rolle vorgesehenen Zusatzkarten sind kein Verteilungsfehler.
+Mischt dann **zwei zusätzliche normale Dorfbewohnerkarten** unter die Rollen. Wenn zehn Personen eine Karte bekommen, mischt ihr also zwölf Karten und teilt zehn aus. Legt die beiden übrigen Karten verdeckt in die Mitte. Wer die zwei Dorfbewohner schon vor dem Mischen beiseitelegt, nimmt dem Dieb die Chance, eine andere Rolle zu ziehen.
 
-## Du wählst aus der Mitte, nicht beim Nachbarn
+## Wann wacht der Dieb nach einem Tausch wieder auf?
 
-Deine Auswahl besteht aus den nicht verteilten Karten. Du nimmst also nicht heimlich die Rolle der Person neben dir. Nach einem Tausch spielst du den übernommenen Charakter; du suchst nicht jede Nacht nach einer neuen Tauschmöglichkeit. Wann dein neuer Charakter handelt, richtet sich nach dem Regelheft.
+Leg die Diebeskarte an die Stelle der gewählten Karte und schließe die Augen. **Sobald die Spielleitung deine neue Rolle aufruft, bist du wieder dran.** Das kann schon wenige Augenblicke später sein.
 
-Überlege vor der Entscheidung, worauf du Lust hast: Möchtest du Informationen in die Diskussion einbringen oder gemeinsam mit dem Rudel bluffen? Lies eine unbekannte Fähigkeit kurz nach. Den Namen einer Figur zu kennen, reicht nicht aus, um ihren Einsatzzeitpunkt zu verstehen.
+- **Du nimmst Amor.** Beim nächsten Aufruf bestimmst du als [Amor](/de/blog/werwolf-amor-verliebte/) das Paar. Anschließend wachen die Verliebten auf.
+- **Du nimmst die Seherin.** Warte auf den Aufruf der [Seherin](/de/blog/werwolf-seherin-strategie/). Du darfst noch in dieser Nacht die Rolle einer Person erfahren.
+- **Du nimmst einen Werwolf.** Öffne die Augen beim Aufruf der Werwölfe und wähle mit dem Rudel ein Opfer.
 
-## Ein Beispiel: Zwei Personen behaupten, die Seherin zu sein
+Die [Spielregel auf den Seiten 12 und 13](https://asmodee-resources.azureedge.net/media/germanyprod/Regeln/Werw%C3%B6lfe_REGEL_DE.pdf#page=12) zeigt die Reihenfolge. Als Spielleitung kannst du bei der Vorbereitung deiner [nächtlichen Aufrufe](/de/blog/werwolf-reihenfolge-nacht/) neben dem Dieb ein Feld freilassen. Trage dort nach seiner Wahl die endgültige Rolle ein, ohne sie laut zu nennen.
 
-Stell dir eine Partie mit genau einer Seherinnenkarte und ohne weitere Rollenwechsel vor. In der Mitte liegen Seherin und Dorfbewohner. Du wählst die Seherin. Bei der ersten Diskussion sagt Ben: „Ich bin die Seherin.“
+## Was verraten dir die Karten am nächsten Morgen?
 
-Du weißt, dass seine Behauptung deiner eigenen Karte widerspricht. Die anderen hören lediglich zwei konkurrierende Geschichten. „Ich war vorher der Dieb“ lässt sie nicht sehen, was du gesehen hast. Wenn du dich äußerst, erkläre deinen Rollenwechsel nachvollziehbar. Ziehe daraus keinen unbelegten Schluss: Eine falsche Rollenbehauptung beweist für sich allein nicht, dass Ben ein Wolf ist.
+Du hast die einzige Seherin in der Mitte gesehen und stattdessen den Werwolf genommen. In der ersten Diskussion behauptet Ben, er sei die Seherin. Wenn es keine weiteren Rollenwechsel gab, weißt du, dass Ben blufft. Die echte Seherin liegt noch auf dem Tisch.
 
-Behalte die Grenze deines Wissens im Blick. Du kennst deine Wahl, aber nicht die Karte jeder anderen Person. Sicherheit über eine Karte macht deine übrigen Vermutungen noch nicht zu Beweisen.
+Jetzt hast du als Wolf ein Problem. Wie erklärst du, woher du das weißt, ohne deine eigene Wahl zu verraten? „Wen hast du heute Nacht überprüft?“ ist eine Frage, die auch ein gewöhnlicher Dorfbewohner stellen könnte. Hör dir an, wie die genannte Person reagiert.
 
-## Eine Gedächtnisstütze für die erste Nacht
+## Wenn alle mitspielen möchten
 
-Markiert als Spielleitung diese einmalige Auswahl deutlich in der [nächtlichen Aufrufreihenfolge](/de/blog/werwolf-reihenfolge-nacht/). Lasst in euren Notizen Platz für die endgültige Rolle: Wer beim Austeilen noch als Dieb eingetragen war, kann danach einen anderen Charakter spielen. Vergewissert euch unauffällig über die Entscheidung, ohne dem Dorf durch einen Kommentar einen Hinweis zu geben.
-
-Für eine vom Handy erzählte Runde bietet Werwolf Undercover eine Erzählfunktion zum gemeinsamen Spielen vor Ort. Ihr findet die App im [App Store](https://apps.apple.com/app/id6740009341) und bei [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover). Folgt dann den dort angebotenen Rollen und Anweisungen. Unsere [Anleitung zur Erzähler-App](/de/blog/werwolf-erzaehler-app/) hilft euch bei der Vorbereitung dieser Alternative.
+Bei einer Runde vor Ort kann Werwolf Undercover die Erzählung übernehmen. Welche Rollen zur Auswahl stehen und wann sie handeln, zeigt euch die App. Unsere [Anleitung zur Erzähler-App](/de/blog/werwolf-erzaehler-app/) hilft beim Einrichten. Ihr findet die App im [App Store](https://apps.apple.com/app/id6740009341) und bei [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover).
