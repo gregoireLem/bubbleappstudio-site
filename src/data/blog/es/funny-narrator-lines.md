@@ -12,6 +12,8 @@ Para **narrar Hombres Lobo con humor**, añade una frase breve entre fases y da 
 
 Estas **12 frases originales de Bubble App Studio** están pensadas para leerlas en voz alta. Añaden ambiente, pero no forman un guion completo ni se presentan como diálogos incluidos en la aplicación. Elige dos o tres para empezar. Nuestro [guion para el narrador](/es/blog/guion-narrador-hombres-lobo/) explica por separado el desarrollo de una partida casera sencilla.
 
+Si vais a jugar a Mafia con roles especiales, el [guion con médico y detective](/es/blog/guion-narrador-mafia-medico-detective/) indica cuándo hacer una pausa para las señales y qué anunciar al amanecer.
+
 ## Dar la bienvenida al pueblo
 
 Úsalas antes de repartir los roles, cuando todos pueden reírse y preguntar libremente.

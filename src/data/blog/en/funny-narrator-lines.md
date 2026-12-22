@@ -3,14 +3,26 @@ translationKey: funny-narrator-lines
 locale: en
 slug: funny-werewolf-narrator-lines
 title: "12 Funny Werewolf Narrator Lines for Your Next Game"
-description: "Original funny lines for a Werewolf narrator, from welcoming the village to voting. Add humour between phases without giving away anyone’s secret role."
+description: "Read a funny Werewolf opening aloud, then move into the first night call. Choose from 12 jokes for the welcome, dawn, debate and vote without revealing roles."
 category: Moderating a game
 image: /assets/roles/villager.png
 published: "2026-11-07"
 ---
-To make your **Werewolf narration funny**, add a short joke between phases, then give the actual instruction clearly. Joke about the imaginary village, its weather or its hopeless paperwork. Keep secret roles out of the punchline.
+Pick two or three of these **12 funny Werewolf narrator lines** for your next game. Keep jokes about the village, its weather or its paperwork. Save the role calls for a quiet room so everyone hears the same instructions.
 
-These **12 original Bubble App Studio lines** are for you to read aloud. They add flavour rather than provide a full script, and we are not presenting them as dialogue included in the app. Pick two or three to try first. Our separate [moderator script](/en/blog/werewolf-moderator-script/) covers the sequence for a simple home game.
+These are original lines for a human moderator to read aloud.
+
+## From a joke to the first night call
+
+Try this short opening with line 3 below. Read the joke while everyone can still see each other.
+
+**Read aloud.** “The village lighting department has lost the switch. Nightfall will therefore proceed exactly as scheduled.”
+
+**Pause.** Let the laughter die down. Check that everyone can hear you before asking anyone to close their eyes.
+
+**Read aloud.** “Everyone, close your eyes. Listen for your role and keep your hands still until I call you.”
+
+Now switch to the script that fits your table. The [Werewolf moderator script](/en/blog/werewolf-moderator-script/) starts with the wolves recognizing each other. In the [Mafia script with a Doctor and Detective](/en/blog/mafia-moderator-script-doctor-detective/), the Mafia picks a target on the first night. Tell the group which opening you’re using before you deal.
 
 ## Welcome everyone to the village
 

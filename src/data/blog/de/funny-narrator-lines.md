@@ -12,6 +12,8 @@ Ein **lustiger Werwolf-Erzählertext** funktioniert mit einem kurzen Spruch zwis
 
 Diese **12 eigenen Sprüche von Bubble App Studio** kannst du selbst vorlesen. Sie ergänzen die Stimmung, ersetzen aber keinen vollständigen Ablauftext. Wir stellen sie auch nicht als Dialoge aus der App vor. Such dir zunächst zwei oder drei aus. Unser separater [Text für die Spielleitung](/de/blog/werwolf-spielleiter-text/) führt durch eine einfache Partie mit Hausregeln.
 
+Spielt ihr Mafia mit Sonderrollen? Im [Vorlesetext für Mafia mit Arzt und Detektiv](/de/blog/mafia-spielleiter-text-arzt-detektiv/) findest du die Pausen für die Handzeichen und die Ansage nach einer Rettung.
+
 ## Das Dorf begrüßen
 
 Diese Sprüche passen vor die Rollenverteilung, wenn alle frei lachen und Fragen stellen können.

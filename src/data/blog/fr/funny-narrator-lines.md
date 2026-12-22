@@ -12,6 +12,8 @@ Pour rendre votre **texte de narrateur Loup-garou drôle**, ajoutez une courte r
 
 Voici **12 phrases originales de Bubble App Studio**, à lire vous-même. Ce sont des touches d’ambiance, pas un script complet ni des répliques annoncées comme présentes dans l’application. Choisissez-en deux ou trois pour commencer. Notre [script de narrateur](/blog/texte-narrateur-loup-garou/) fournit séparément le déroulement d’une partie maison simple.
 
+Vous jouez à Mafia avec des rôles spéciaux ? Le [texte du meneur avec Médecin et Détective](/blog/texte-meneur-mafia-medecin-detective/) indique quand laisser le silence pour les gestes et quoi annoncer au réveil.
+
 ## Pour accueillir le village
 
 À placer avant la distribution des rôles : chacun peut rire et poser ses questions librement.
