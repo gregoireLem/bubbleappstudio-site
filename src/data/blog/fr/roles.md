@@ -2,15 +2,29 @@
 translationKey: roles
 locale: fr
 slug: roles-loup-garou
-title: "Les rôles du Loup-garou : Villageois, Voyante, Sorcière et autres"
-description: "Comprenez les principaux rôles du Loup-garou, leurs pouvoirs habituels et les stratégies pour débuter. Choisissez les personnages de votre soirée."
+title: "Rôles du Loup-garou – 7 personnages et leurs pouvoirs"
+description: "Qui se réveille la nuit au Loup-garou ? Retrouvez le pouvoir de chaque personnage dans un tableau et suivez la première enquête de la Voyante."
 category: Rôles et stratégie
 image: /assets/roles/seer.png
 published: "2026-09-15"
 ---
-Au Loup-garou, votre rôle définit une équipe, un objectif et parfois une action spéciale. Comprendre ces différences enrichit les débats : chacun ne possède pas les mêmes informations et une personne mystérieuse n’est pas forcément un loup.
+**Les Loups choisissent une victime la nuit, la Voyante découvre une carte et le village vote le jour.** Si vous venez de recevoir votre carte, repérez votre personnage dans le tableau avant de fermer les yeux.
 
-Les personnages ci-dessous figurent sur le site de Loup-garou Undercover. Ce guide décrit les conventions courantes du jeu, pas le détail de chaque réglage de l’application. Pouvoirs, ordre des actions et conditions de victoire varient : lisez toujours les instructions de votre partie.
+## Quand agir avec chacun des sept rôles ?
+
+Ce tableau suit le [livret du Pacte, pages 8 à 10](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf#page=8). Si vous jouez avec Loup-garou Undercover, laissez-vous guider par la narration et les consignes de votre partie.
+
+| Personnage | Quand et comment jouer |
+| --- | --- |
+| **Villageois** | La nuit, gardez les yeux fermés. Le jour, posez des questions et votez. |
+| **Loup-garou** | Chaque nuit, mettez-vous d’accord avec la meute sur une victime. |
+| **Voyante** | Chaque nuit, désignez une personne. Le meneur vous montre sa carte en secret. |
+| **Sorcière** | Après le choix des loups, vous pouvez sauver la victime, empoisonner quelqu’un ou faire les deux. Chaque potion ne sert qu’une fois. |
+| **Chasseur** | Si les loups vous dévorent ou si le village vous élimine au vote, choisissez aussitôt la personne qui meurt avec vous. |
+| **Cupidon** | La première nuit, désignez deux amoureux. Si l’un meurt, l’autre meurt aussi. |
+| **Petite Fille** | Pendant le tour des loups, vous pouvez les épier en entrouvrant les yeux. S’ils vous surprennent, vous devenez leur victime à la place de la personne choisie. |
+
+Vous menez la partie ? Consultez [l’ordre des appels de nuit](/blog/ordre-roles-nuit-loup-garou/) pour distinguer les rôles à réveiller une seule fois de ceux qui jouent chaque nuit.
 
 ## Villageois : transformer les échanges en indices
 
@@ -30,11 +44,11 @@ Pour choisir une cible de nuit et défendre vos votes sans vous contredire, lise
 
 Si votre partie inclut le Garde, la meute peut rencontrer un obstacle la nuit. Notre [guide du Garde](/blog/garde-loup-garou-qui-proteger/) explique comment choisir qui protéger et ce que sa survie permet de déduire.
 
-## Voyante : exploiter une information sans tout révéler
+## Que sait la Voyante après la première nuit ?
 
-Dans de nombreuses versions, la Voyante examine un joueur la nuit pour obtenir une information sur son identité ou son camp. La précision de cette information dépend des règles. Orientez vos questions grâce à ce que vous savez, en tenant compte du risque de devenir une cible si vous annoncez votre rôle.
+**Votre première nuit de Voyante.** Vous désignez Camille et le meneur vous montre la carte du Chasseur. Au réveil, Hugo accuse Camille d’être un loup parce qu’il a entendu sa chaise grincer. Vous connaissez la carte de Camille. Vous ignorez encore si Hugo bluffe ou s’il se trompe.
 
-Une identité connue ne résout pas toute la partie. Observez les réactions des autres et séparez vos certitudes de vos suppositions.
+Sans révéler votre rôle, demandez-lui « À part le bruit de la chaise, qu’est-ce qui te fait soupçonner Camille ? » Si le vote se retourne contre Camille, vous pourrez alors décider de dire ce que vous avez vu.
 
 Pour choisir une cible et décider quand partager votre information, consultez notre [guide de stratégie de la Voyante](/blog/voyante-loup-garou-strategie/), avec un exemple sur deux nuits.
 
@@ -44,13 +58,13 @@ La Sorcière dispose souvent de pouvoirs limités pour sauver ou éliminer un jo
 
 Pour peser le soin et le poison, lisez notre [guide des potions de la Sorcière](/blog/sorciere-loup-garou-potions-strategie/), avec les différences entre versions et un exemple du coût d’une mauvaise cible.
 
-Le Chasseur élimine couramment un autre joueur lorsqu’il meurt, selon les règles de la version. Réfléchissez à vos meilleurs indices avant ce moment : une accusation spectaculaire n’est pas forcément solide.
+Le Chasseur élimine couramment un autre joueur lorsqu’il meurt, selon les règles de la version. Gardez une cible en tête pendant les débats. Une accusation spectaculaire peut reposer sur un indice fragile.
 
 Notre [guide du Chasseur](/blog/chasseur-loup-garou-role-strategie/) explique quand son pouvoir intervient, comment préparer sa cible et ce que change un tir mal dirigé.
 
 ## Cupidon et Petite Fille : à introduire ensuite
 
-Cupidon lie généralement deux amoureux dont les destins deviennent liés. Selon leurs camps, leur objectif peut différer de celui du village. Expliquez ce qui arrive lorsque l’un meurt avant le début de la partie.
+Avant de distribuer les cartes, expliquez ce qui arrive aux amoureux si l’un des deux meurt. Dans Le Pacte, si un loup et un villageois tombent amoureux, ils doivent finir la partie seuls tous les deux pour gagner.
 
 Pour comprendre le choix du duo et son objectif, lisez notre [guide de Cupidon et des amoureux](/blog/cupidon-amoureux-loup-garou/), avec un exemple de défense pendant le débat.
 

@@ -11,12 +11,12 @@
   ],
   "es": [
     "rules",
-    "narrator-app",
-    "narrator-script"
+    "narrator-script",
+    "narrator-app"
   ],
   "de": [
     "narrator-script",
     "funny-narrator-lines",
-    "roles"
+    "wolf-strategy"
   ]
 }

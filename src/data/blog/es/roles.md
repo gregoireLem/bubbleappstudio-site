@@ -2,15 +2,29 @@
 translationKey: roles
 locale: es
 slug: roles-hombres-lobo
-title: "Roles de hombres lobo: Aldeano, Vidente, Bruja y más"
-description: "Conoce los principales roles de hombres lobo, sus poderes habituales y consejos para principiantes. Prepara los personajes de tu próxima partida."
+title: "Hombres Lobo – 7 personajes y sus poderes"
+description: "¿Qué hace cada personaje de Hombres Lobo? Consulta la tabla de roles y descubre cómo usar la primera pista de la Vidente en el debate."
 category: Roles y estrategia
 image: /assets/roles/seer.png
 published: "2026-09-15"
 ---
-Tu rol en hombres lobo define un equipo, un objetivo y, a veces, una acción especial. Comprender estas diferencias mejora los debates: cada persona puede tener información distinta y alguien reservado no es necesariamente un lobo.
+**Los lobos eligen a una víctima por la noche, la Vidente descubre la carta de otro jugador y la aldea vota de día.** Si acabas de recibir tu carta, busca tu personaje antes de cerrar los ojos.
 
-Estos personajes aparecen en el sitio de Hombre lobo Undercover. La guía describe convenciones habituales, no todos los ajustes de la aplicación. Los poderes, el orden y las condiciones de victoria varían entre versiones: leed las instrucciones de vuestra partida.
+## ¿Cuándo actúa cada personaje de Hombres Lobo?
+
+La tabla sigue el [reglamento de El Pacto, páginas 8 a 10](https://cdn.svc.asmodee.net/production-asmodeees/uploads/2023/06/LG03ES_RULES_2020-20191129.pdf#page=8). Si jugáis con Hombre lobo Undercover, seguid la narración y las indicaciones de la aplicación.
+
+| Personaje | Cuándo y cómo jugar |
+| --- | --- |
+| **Aldeano** | De noche, mantén los ojos cerrados. De día, haz preguntas y vota. |
+| **Hombre lobo** | Cada noche, ponte de acuerdo con la manada para elegir a una víctima. |
+| **Vidente** | Cada noche, señala a otra persona. El narrador te enseña su carta en secreto. |
+| **Bruja** | Tras el ataque de los lobos, puedes salvar a la víctima, envenenar a alguien o hacer ambas cosas. Solo puedes usar cada poción una vez. |
+| **Cazador** | Si te devoran los lobos o te elimina la aldea en la votación, elige en ese momento a quién te llevas por delante. |
+| **Cupido** | La primera noche, elige a dos enamorados. Si uno muere, el otro también. |
+| **Niña pequeña** | Mientras los lobos están despiertos, puedes espiarlos entreabriendo los ojos. Si te descubren, ocupas el lugar de su víctima. |
+
+¿Te toca narrar la partida? Consulta el [orden de los turnos nocturnos](/es/blog/orden-noche-hombres-lobo/) para saber a quién llamar solo la primera noche y a quién despertar en cada ronda.
 
 ## Aldeano: convertir conversaciones en pistas
 
@@ -30,11 +44,11 @@ Para elegir un objetivo nocturno y justificar tus votos sin contradecirte, consu
 
 Si en vuestra partida hay un guardia, la manada puede encontrarse con que su objetivo está protegido. La [guía del guardia](/es/blog/guardia-hombres-lobo-a-quien-proteger/) explica cómo se ve esa decisión desde el otro bando.
 
-## Vidente: información y riesgo
+## ¿Qué sabe la Vidente después de la primera noche?
 
-En muchas versiones, la Vidente investiga a alguien de noche para conocer información sobre su identidad o equipo. La información exacta depende de las reglas. Aprovechadla para orientar preguntas, teniendo en cuenta el riesgo de convertiros en objetivo al revelar vuestro rol.
+**Tu primera noche como Vidente.** Señalas a Dani y el narrador te muestra la carta del Cazador. Al amanecer, Marta dice que Dani es un lobo porque oyó moverse su silla. Tú sabes qué carta tiene Dani. Aún te queda por averiguar si Marta intenta engañar a la aldea o se ha equivocado.
 
-Conocer un equipo no resuelve toda la partida. Observad cómo reaccionan los demás y separad lo confirmado de las suposiciones.
+Prueba a preguntarle «Aparte del ruido de la silla, ¿qué te hace sospechar de Dani?». Así puedes escuchar su explicación antes de decidir si te conviene revelar tu papel para evitar que la aldea vote contra Dani.
 
 Para elegir a quién investigar y cuándo compartir los resultados, consulta la [guía de estrategia de la Vidente](/es/blog/vidente-hombres-lobo-estrategia/), con un ejemplo de dos noches.
 
@@ -50,7 +64,7 @@ La [guía del Cazador](/es/blog/cazador-hombres-lobo/) explica cuándo se activa
 
 ## Cupido y Niña pequeña: para más adelante
 
-Cupido suele unir a dos enamorados cuyos destinos quedan conectados. Según sus equipos, podrían tener un objetivo de victoria diferente. Explicad qué ocurre cuando uno muere antes de iniciar la partida.
+Antes de repartir las cartas, explicad qué les ocurre a los enamorados si uno de los dos muere. En El Pacto, si se enamoran un lobo y un aldeano, solo ganan si son los dos últimos en quedar con vida.
 
 Para entender la elección de la pareja y su objetivo, consulta la [guía de Cupido y los enamorados](/es/blog/cupido-enamorados-hombres-lobo/), con un ejemplo de defensa durante el debate.
 
