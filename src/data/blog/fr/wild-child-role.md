@@ -2,38 +2,54 @@
 translationKey: wild-child-role
 locale: fr
 slug: enfant-sauvage-loup-garou-modele
-title: "Enfant sauvage au Loup-garou : comment choisir son modèle ?"
-description: "Comprenez le rôle de l’Enfant sauvage, choisissez votre modèle et suivez un exemple de changement de camp. Avec des repères pour le meneur."
+title: "Enfant sauvage au Loup-garou – quand change-t-il de camp ?"
+description: "Quel est le rôle de l’Enfant sauvage au Loup-garou ? Découvrez quand il devient loup, s’il peut voter contre son modèle et avec qui il gagne."
 category: Rôles et stratégie
 image: /assets/wolfo.png
 published: "2026-11-21"
 ---
-**L’Enfant sauvage commence Villageois et désigne secrètement un modèle la première nuit. Si cette personne est éliminée, il devient Loup et rejoint la meute la nuit suivante. Le camp du modèle ne change pas cette règle.** C’est le fonctionnement décrit dans le [livret du Pacte, page 14](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf#page=14), qui sert de repère ici. Dans une autre édition ou dans l’application, suivez les consignes de votre partie.
+**L’Enfant sauvage commence dans le camp du village. La première nuit, il choisit secrètement un modèle. Si son modèle est éliminé, l’Enfant sauvage devient aussitôt Loup-garou et se réveille avec la meute la nuit suivante.**
 
-## Qui choisir comme modèle ?
+C’est la règle du [Pacte, page 14](https://cdn.svc.asmodee.net/production-asmodeeca/uploads/2023/07/WerewolvesThePact_FR_Rules.pdf#page=14). Si vous jouez avec une autre édition ou avec l’application, suivez les consignes de votre partie.
 
-Pensez à la place que cette personne pourrait prendre dans les discussions. Quelqu’un qui accuse beaucoup peut devenir une cible du vote ; quelqu’un qui aide le village à avancer peut attirer l’attention des Loups. Une personne discrète n’est pas à l’abri non plus. Ce sont des possibilités, pas des prédictions fiables dès la première nuit.
+## Avec qui gagne l’Enfant sauvage ?
 
-Pour découvrir le rôle, choisissez surtout un modèle dont vous arriverez à suivre les interventions et les votes. Vous pourrez ainsi expliquer votre raisonnement après la partie : « Je pensais que Sam resterait longtemps, car il posait des questions sans monopoliser le débat. » Cela donne quelque chose à observer, au-delà d’un choix par affinité.
+- **Son modèle reste en vie.** L’Enfant sauvage joue pour le village et gagne si les Villageois l’emportent.
+- **Son modèle est éliminé.** L’Enfant sauvage passe du côté des Loups et gagne si la meute l’emporte.
 
-Évitez ensuite de traiter toutes les accusations contre votre modèle comme des attaques personnelles. Demandez quel fait les motive. Vous pouvez défendre un raisonnement sans affirmer que la personne est forcément innocente. Le [guide des rôles](/blog/roles-loup-garou/) aide à distinguer les informations dont dispose chaque personnage.
+Et si le modèle est lui-même un loup ? Tant qu’il est en vie, l’Enfant sauvage reste du côté du village. Le camp du modèle ne joue aucun rôle dans la transformation.
 
-## Un exemple : le vote contre Sam
+## Peut-il voter contre son modèle ?
 
-Imaginons une partie dans laquelle Léa est l’Enfant sauvage et choisit Sam. Pendant le premier débat, elle remarque que Noé a changé de cible sans explication. Elle lui demande pourquoi. Plus tard, le village vote contre Sam et l’élimine ; Léa reste en jeu et la partie continue.
+**Oui.** Dans Le Pacte, l’Enfant sauvage peut même donner la voix décisive contre son modèle. Ce qui compte pour le changement de camp, c’est le résultat du vote.
 
-Pour jouer cette transition, Léa a deux choses à garder en tête : **son nouvel objectif et ce qu’elle a déjà dit**. Sa remarque sur Noé reste un fait public. Si elle se met soudain à le défendre sans raison, les autres peuvent relever ce revirement. Elle peut plutôt reprendre la discussion là où elle l’avait laissée : « Noé, je voulais encore comprendre ton premier vote. »
+Imaginons que Léa ait choisi Sam la première nuit. Elle vote contre Sam. Dans les deux cas suivants, Léa reste en jeu et la partie continue.
 
-Le changement de camp ne réécrit pas les échanges précédents. Notre [guide pour jouer Loup](/blog/loup-garou-strategie-loup/) propose des exemples pour participer aux débats tout en gardant un discours cohérent.
+| Résultat du vote | Que fait Léa la nuit suivante ? |
+| --- | --- |
+| Le village élimine Sam. | Léa ouvre les yeux à l’appel des Loups et choisit une victime avec eux. |
+| Le village élimine Inès. Sam reste en vie. | Léa garde les yeux fermés à l’appel des Loups. Elle joue toujours pour le village. |
+
+À l’inverse, même si Léa a défendu Sam pendant tout le débat, elle rejoint la meute dès que Sam est éliminé. C’est aussi le cas si les Loups dévorent Sam pendant la nuit. Léa les rejoindra alors à leur prochain réveil.
+
+## Qui choisir comme modèle ?
+
+Si vous voulez rester du côté du village, demandez-vous qui a des chances de tenir plusieurs tours. Une personne qui accuse beaucoup peut attirer les votes. Celle qui pose les bonnes questions risque de devenir une cible des Loups.
+
+Pour une première partie, choisissez quelqu’un dont vous pourrez suivre les prises de parole. Le [guide des rôles](/blog/roles-loup-garou/) vous aidera à distinguer ce que chacun peut savoir au réveil. Quand on accuse votre modèle, demandez sur quel fait repose le soupçon. Vous pouvez défendre son raisonnement sans prétendre connaître sa carte.
+
+Si vous changez de camp, les autres gardent en mémoire vos paroles. Imaginez que Léa ait demandé à Noé pourquoi il avait changé son vote juste avant l’élimination de Sam. Au matin, elle peut reprendre cette question restée sans réponse. Notre [guide pour jouer Loup](/blog/loup-garou-strategie-loup/) propose d’autres façons de garder un discours cohérent.
 
 ## Ce que le meneur doit noter
 
-Sur votre fiche privée, réservez trois repères : **identité de l’Enfant sauvage**, **modèle choisi**, **état actuel du rôle**. Lors d’une élimination, relisez les liens qui concernent cette personne avant de préparer la prochaine phase. Ne vous fiez pas seulement à votre souvenir de la distribution.
+Sur votre [fiche de meneur](/blog/fiche-meneur-loup-garou-imprimer/), notez les deux prénoms et le camp actuel dès la première nuit. Si Sam est éliminé au deuxième vote, votre note privée peut tenir sur une ligne.
 
-Préparez aussi une manière discrète de donner les consignes nécessaires. Nommer publiquement le modèle ou annoncer qu’un rôle vient de changer fournirait un indice supplémentaire au village. Le [guide de l’ordre de nuit](/blog/ordre-roles-nuit-loup-garou/) aide à organiser les appels sans improviser devant le groupe.
+**Léa → modèle Sam → Sam éliminé au 2ᵉ vote → Léa devient louve, réveil avec la meute.**
 
-## Et avec Loup-garou Undercover ?
+Avant d’annoncer un vainqueur, comptez Léa dans son nouveau camp. Vérifiez ensuite les [conditions de victoire](/blog/conditions-victoire-loup-garou/) de votre partie. Si le jeu continue, gardez le même ton pour [l’appel des Loups](/blog/ordre-roles-nuit-loup-garou/). Annoncer le changement de camp à voix haute donnerait un indice au village.
 
-L’Enfant sauvage figure dans l’historique des versions de l’application sur [l’App Store](https://apps.apple.com/app/id6740009341). Pour l’essayer sur iPhone, vérifiez les rôles proposés dans votre version et lisez ses instructions. L’application assure la narration pour un groupe réuni autour du téléphone ; la règle du Pacte ci-dessus ne remplace pas ses consignes.
+## Et avec Loup-garou Undercover ?
 
-Sur Android, consultez la [fiche Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover) et les rôles disponibles dans votre version. Avant la première nuit, préparez le son et protégez l’écran des regards avec notre [guide de l’application narrateur](/blog/application-narrateur-loup-garou/).
+L’Enfant sauvage figure dans l’historique des versions sur l’[App Store](https://apps.apple.com/app/id6740009341). Pour jouer sur iPhone, vérifiez les rôles proposés dans votre version. Sur Android, consultez la [fiche Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover) et la liste des rôles dans l’application.
+
+Le téléphone assure la narration pour le groupe réuni autour de la table. Avant de commencer, vérifiez que tout le monde entend les consignes et que chacun peut consulter son rôle à l’abri des regards. Le [guide de l’application narrateur](/blog/application-narrateur-loup-garou/) vous aide à préparer la première nuit.
