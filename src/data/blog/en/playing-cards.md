@@ -2,60 +2,70 @@
 translationKey: playing-cards
 locale: en
 slug: play-mafia-werewolf-with-playing-cards
-title: "Play Mafia or Werewolf With a Regular Deck of Cards"
-description: "Use ordinary playing cards to assign secret roles at game night. See a nine-card Werewolf setup, a clear role key and the checks to make before dealing."
+title: "How to Play Werewolf or Mafia With a Deck of Cards"
+description: "Use nine playing cards for a group of ten. See which cards to deal for Werewolf or Mafia, then walk through the first night, a Doctor save and the vote."
 category: Setting up a game
 image: /assets/roles/villager.png
 published: "2026-11-27"
 ---
-**Yes, you can use a regular deck of playing cards to assign Mafia or Werewolf roles.** Each selected card stands for a character; you are not taking tricks or adding up card values. Agree on a role key, set aside the cards you will use and deal them face down.
+**For ten people, choose one moderator and deal nine cards.** Pull both black aces, the king and queen of hearts, and the 2 through 6 of hearts from a regular deck. Shuffle just those cards and deal one face down to everyone except the moderator.
 
-The deck does not determine anyone’s powers. Choose your rules first. If your friends know Mafia and want to try Werewolf, our [Mafia vs Werewolf comparison](/en/blog/mafia-vs-werewolf/) explains what to check before swapping character names.
+Your card tells you who you are. Check it privately and put it back face down. **Keep the same role for the whole game.** You won’t draw another card at night or play one to vote.
 
-## A nine-card example for ten people
+## Which cards do you use for Werewolf or Mafia?
 
-This example uses [Stellar Factory’s setup](https://playwerewolf.co/pages/rules): **one Moderator, two Werewolves, one Seer, one Doctor and five Villagers**. Nine people receive secret roles; the tenth moderates outside both teams. For a different headcount, see our [guide to setting up roles for your group](/en/blog/werewolf-group-role-setup/).
+Pick one column before you shuffle. The Werewolf lineup follows [Stellar Factory’s rules](https://playwerewolf.co/pages/rules). The Mafia column uses our house rules. We chose the suits and ranks so you can switch from [Werewolf to Mafia](/en/blog/mafia-vs-werewolf/) between games with the same nine cards.
 
-Here is our suggested card-to-role key using a standard 52-card deck. It is a convenient convention, not an official code shared by every Mafia or Werewolf version.
-
-| Cards to keep | Assigned role | Count |
+| Cards to keep | Werewolf | Mafia |
 | --- | --- | --- |
-| Ace of spades and ace of clubs | Werewolves | 2 |
-| King of hearts | Seer | 1 |
-| Queen of hearts | Doctor | 1 |
-| 2, 3, 4, 5 and 6 of hearts | Ordinary Villagers | 5 |
+| Both black aces | 2 Werewolves | 2 Mafia members |
+| King of hearts | Seer | Detective |
+| Queen of hearts | Doctor | Doctor |
+| 2 through 6 of hearts | 5 Villagers | 5 Townspeople |
 
-**That makes nine cards.** Set aside the other 43 cards from the 52-card deck, plus any jokers, before dealing. The moderator does not need a tenth role card.
+**Quick check before dealing.** You should have two black cards and seven red ones. The black cards are the ace of spades and the ace of clubs. Set aside the other 43 cards and any jokers. If your group is a different size, see [how to choose roles for your player count](/en/blog/werewolf-group-role-setup/).
 
-Before assigning the queen of hearts, read our [Doctor role guide for Mafia and Werewolf](/en/blog/mafia-werewolf-doctor-role/): being allowed to choose yourself and being allowed to do so on consecutive nights are different questions.
+Show everyone the chart before you deal. Leave it in view so someone who forgets what the queen does can check without giving away their role. Check the backs, too. A single bent corner could give away a wolf.
 
-## Explain the key before shuffling
+## How to run the first night of Werewolf
 
-Lay out the nine cards face up and explain the mapping. Use full card names: “king of hearts,” not just “king.” In this example, the king of spades represents nobody because it is not in the selected deck.
+Have everyone close their eyes. Follow the [night order](/en/blog/werewolf-night-role-order/) below. After each turn, ask that role to close their eyes before you call the next one. Players point in silence and leave their cards on the table.
 
-Next, explain the powers from your chosen rules. A card’s rank does not explain its ability: a queen does not automatically act as a Witch just because another group uses that convention. Leave the card-to-role key where everyone can read it, but keep any list linking players’ names to secret roles private.
+1. **Black aces, wake up.** The two Werewolves find each other and agree on one person to attack. The moderator notes the name.
+2. **Queen of hearts, wake up.** The Doctor picks one person to protect. In this version the Doctor can choose themselves. If the names match, the target survives.
+3. **King of hearts, wake up.** The Seer points to another player. The moderator gives a silent thumbs-up for a Werewolf or a thumbs-down for someone on the village team.
 
-Check that the card backs match and that a crease or mark does not identify a particular card. Avoid filling a gap with a card from a different deck whose back stands out.
+**Try this example.** The aces point to Sam. The queen also points to Sam. The king checks Riley, who has the ace of clubs. The moderator gives the Seer a private thumbs-up. At dawn the moderator says, “The Doctor saved someone last night.” Sam’s name and Riley’s role stay secret.
 
-## Deal one role to each player
+What if the Doctor had picked someone else? At dawn, the moderator would announce that Sam was eliminated. Sam is out and leaves the card face down. In either case, keep calling every role on later nights, even after a player is out, so the calls don’t reveal which cards are gone.
 
-1. **Count again:** nine cards and nine recipients.
-2. **Shuffle face down**, then deal one card to each player. Do not keep the order from the table above.
-3. **Let everyone check their own card privately.** They then place it face down in front of them.
-4. **Start your version’s night calls.** The moderator prepares private notes and uses the same ruleset for the calls and the powers.
+## How do you vote and win?
 
-Our [night order guide](/en/blog/werewolf-night-role-order/) helps with that preparation. Do not show a neighbor your card to ask what it means. Check the public role key, or use the discreet way of asking the moderator that you agreed on before play.
+Everyone still playing discusses who might hold a black ace. If one person accuses Riley and a second backs the accusation, give Riley 30 seconds to respond. Then vote on whether to eliminate Riley. It takes a majority to send someone out. Anyone who leaves the game sits out future discussions and votes.
 
-## What if the selected deck is wrong?
+In the example where Sam survived, all nine players are still in. **Five votes out of nine eliminate Riley.** Four votes fall short, so discussion continues. Check the teams after each elimination. If the game continues, start a new night after the village votes someone out or your agreed time for discussion runs out.
 
-Imagine counting only eight cards before dealing: the six of hearts is still in the box. Add it, recount and shuffle the whole selection.
+- **The village wins** when both black aces are out.
+- **The wolves win** when they equal the number of remaining village players. If only the two black aces, the king and the queen remain, the wolves win. The Seer and Doctor both count toward the village.
 
-If players have already looked at their cards when you discover a missing or duplicate role, **collect every card and deal the corrected selection again**. Publicly handing someone the only missing role could reveal their team. This is our practical suggestion for fixing a setup mistake, not a character ability.
+For a different edition, check its [win conditions](/en/blog/werewolf-win-conditions/) before you deal.
 
-Before a rematch, collect cards from eliminated players too. Rebuild the original nine-card selection before shuffling; nobody carries their previous identity into the new game.
+## Playing Mafia with the same nine cards
+
+Use the Mafia column. At night, the two black aces agree on a target. Call the queen next and the king last. In our house rules, the [Doctor](/en/blog/mafia-werewolf-doctor-role/) must protect someone else. The Detective checks one person for Mafia membership.
+
+The daytime vote changes, too. Everyone points to one other player. With a **4–3–2 split**, the person with four votes is out, even though four would fall short in the Werewolf example. A tie for first leaves everyone in. The town wins when both aces are out. The Mafia wins when its members equal or outnumber the other players still in.
+
+Use the [night calls and voting instructions](/en/blog/mafia-moderator-script-doctor-detective/) if you’re moderating for the first time.
+
+## What if you deal the wrong cards?
+
+Suppose you find the six of hearts in the box after everyone has checked their cards. Collect the whole deal, add the missing card, shuffle and deal again. Handing the six to the one player without a card would tell everyone that person’s team.
+
+Before a rematch, collect cards from eliminated players too. Count all nine cards before you shuffle again.
 
 ## What if nobody wants to moderate?
 
-For a phone-guided game night, Werewolf Undercover provides narration for friends playing together in person. Get the app on the [App Store](https://apps.apple.com/app/id6740009341) or [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover), then follow its setup and role instructions.
+[Werewolf Undercover](/en/blog/werewolf-narrator-app/) can narrate a game of Werewolf for friends playing together in person. Put the deck away for that game and follow the app’s own role assignments and prompts. Get it on the [App Store](https://apps.apple.com/app/id6740009341) or [Google Play](https://play.google.com/store/apps/details?id=xyz.bubbleappstudio.werewolfundercover).
 
-Our [narrator app guide](/en/blog/werewolf-narrator-app/) covers preparing the phone. If you have neither a regular deck nor a dedicated game set, see [how to play Werewolf without cards](/en/blog/werewolf-game-without-cards/) for other options.
+If you left the deck at home, here are [other ways to play Werewolf without cards](/en/blog/werewolf-game-without-cards/).
